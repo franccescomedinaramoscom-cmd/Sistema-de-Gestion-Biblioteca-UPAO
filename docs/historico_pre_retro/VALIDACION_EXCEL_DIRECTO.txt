@@ -1,0 +1,16 @@
+Validación de la importación directa Excel .xlsx — Biblioteca UPAO
+
+Formato de entrada: XLSX auténtico (no CSV ni XLS), hoja Padron, columnas A-F:
+codigo, nombres, apellidos, correo, carrera, ciclo.
+Límites: 5 MB por archivo y 2000 estudiantes; se rechazan las fórmulas en la hoja Padron.
+No se agregaron dependencias de npm para la lectura de XLSX.
+
+Pruebas ejecutadas en entorno de preparación:
+node --test tests/mejoras_profesor.test.js tests/reglas_basicas.test.js
+Resultado: 17 pruebas aprobadas, 0 fallidas.
+Incluye lectura del Excel de ejemplo, rechazos de texto/CSV renombrado, duplicados,
+carreras inexistentes, ciclos fuera del máximo, controles de acceso y auditoría.
+
+La compilación Vite de la interfaz y las pruebas de integración completa con Express
+siguen pendientes en Windows: se necesita instalar npm dependencies con conexión a internet.
+En tu computadora usa npm.cmd install; npm.cmd run build; npm.cmd test; npm.cmd start.

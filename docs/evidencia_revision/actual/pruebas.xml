@@ -1,0 +1,755 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="HU-09: cambiar clave invalida sesiones y mantiene regla 8-10" time="0.011866" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Preparación: crear libro y préstamo para pruebas avanzadas" time="0.002265" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-10: historial privado con fechas y búsqueda por código" time="0.000189" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-11: sanción bloquea solicitudes/entrega pero no devolución" time="0.000089" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-12: renovación única, rechazo por demanda de otros estudiantes" time="0.000139" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-13: pérdida única, impide solicitudes y recuperación mantiene trazabilidad" time="0.000059" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-14: cuentas, permiso de admin, unicidad y no eliminar último administrador" time="0.000050" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-15: carreras 1..20, duplicados y no bajar ciclo bajo estudiantes" time="0.000082" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-16/17: inventario cuadra y los vencidos no incluyen hoy" time="0.000409" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-18/19/20: permisos, filtro inclusivo, CSV seguro, indicadores consistentes" time="0.000193" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-13 automático: 29 días no, a 30 días registra una sola vez" time="0.000089" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-19: CSV conserva tildes y neutraliza fórmulas de Excel" time="0.000073" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Carreras: solo el administrador puede consultar gestion, historial o realizar cambios" time="0.011671" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Carreras: alta aumenta el total y agrega registro de auditoria con responsable" time="0.001783" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Carreras: cambios de nombre conservan estudiantes y cambios de ciclos no invalidan matrículas" time="0.000087" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Carreras: el historial persiste en SQLite y no se pierde al abrir otra conexión" time="0.000052" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="tests/casos_historias.test.js" time="0.102933" classname="test" failure="test failed">
+		<failure type="testCodeFailure" message="test failed">
+[Error: test failed] { code: 'ERR_TEST_FAILURE', failureType: 'testCodeFailure', cause: 'test failed', exitCode: 1, signal: null }
+		</failure>
+	</testcase>
+	<testcase name="Registro exige correo coherente con nombre y dos apellidos" time="0.008880" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Migración de cuentas demo antiguas sin alterar otros registros" time="0.000816" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-01: entrar, contraseñas protegidas y prohibición de otra función" time="0.009992" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-02: registros válidos, contraseñas 8-10, correos y ciclos" time="0.002083" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-03/04: libro, copias únicas, búsqueda y disponibilidad" time="0.000079" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-05/06: solicitud pendiente no reserva, aprobar sí, cancelar libera" time="0.000079" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-07/08: nuevo pedido, entrega única, devolución única y mantenimiento" time="0.000121" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Protecciones: no baja con préstamo abierto, baja de copia reservada ni doble entrega" time="0.000043" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Sprint 2: dos aprobaciones no pueden reservar el mismo ejemplar" time="0.000037" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Límite de 3: pedidos, reservas y préstamos; cancelar y devolver liberan lugar" time="0.000047" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="SQLite conserva los registros en disco al abrir otra conexión" time="0.000206" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-01: cerrar sesión realmente invalida el acceso anterior" time="0.000189" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="Permisos: el administrador puede gestionar estudiantes, pero no modificar libros" time="0.000075" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-06: rechazo requiere motivo, deja el libro libre y no se duplica" time="0.000035" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-03: copia en mantenimiento o de baja no está disponible" time="0.000028" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="tests/interfaz_casos.test.js" time="0.056285" classname="test" failure="test failed">
+		<failure type="testCodeFailure" message="test failed">
+[Error: test failed] { code: 'ERR_TEST_FAILURE', failureType: 'testCodeFailure', cause: 'test failed', exitCode: 1, signal: null }
+		</failure>
+	</testcase>
+	<testcase name="libro inicial de demostración conserva autores separados" time="0.002677" classname="test"/>
+	<testcase name="XLSX real contiene las seis columnas, códigos y tildes" time="0.005199" classname="test"/>
+	<testcase name="no acepta CSV renombrado ni texto plano por el importador" time="0.000944" classname="test"/>
+	<testcase name="vista previa XLSX solo consulta y bloquea permisos de estudiante" time="0.004100" classname="test"/>
+	<testcase name="valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo" time="0.006857" classname="test"/>
+	<testcase name="importa Excel sin confirmación manual, activa padrón y conserva trazabilidad" time="0.061213" classname="test"/>
+	<testcase name="actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos" time="0.003762" classname="test"/>
+	<testcase name="guarda ubicación exacta y el historial sin alterar otros ejemplares" time="0.003679" classname="test"/>
+	<testcase name="alertas no sancionan automáticamente y reportes no duplican copias" time="0.024297" classname="test"/>
+	<testcase name="vencido ayer alerta; vence hoy no; las alertas no crean sanciones" time="0.006582" classname="test"/>
+	<testcase name="administrador corrige una sanción con motivo y conserva historial" time="0.001816" classname="test"/>
+	<testcase name="CP-17-03 | las alertas distinguen pérdida y atraso sin duplicación (aislada)" time="0.003176" classname="test"/>
+	<testcase name="el archivo rechazado no registra alumnos ni lotes (todo o nada)" time="0.014054" classname="test"/>
+	<testcase name="un código ocupado por administrador o bibliotecario nunca se reusa para alumno" time="0.003586" classname="test"/>
+	<testcase name="rechaza correo institucional que pertenece a otra cuenta aunque cambie el código" time="0.004384" classname="test"/>
+	<testcase name="un clic importa todo el lote sin confirmar, nuevos activos en padrón" time="0.047981" classname="test"/>
+	<testcase name="CP-02-04 | Excel entregado: parser, vista previa, aplicación y repetición (aislada)" time="0.097561" classname="test"/>
+	<testcase name="Contraseñas de 8 a 10 caracteres alfanuméricos" time="0.001376" classname="test"/>
+	<testcase name="La contraseña se guarda protegida y puede comprobarse" time="0.148320" classname="test"/>
+	<testcase name="Correo institucional y códigos únicos normalizados" time="0.000571" classname="test"/>
+	<testcase name="Los ciclos deben ser enteros dentro del plan" time="0.000225" classname="test"/>
+	<testcase name="Las fechas de vencimiento se verifican sin adelantar días" time="0.000812" classname="test"/>
+	<testcase name="Formato de correo de estudiante relacionado con ambos apellidos" time="0.000621" classname="test"/>
+	<testcase name="HU-01: los tres roles acceden y el servidor mantiene sus permisos" time="0.009878" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-03: múltiples autores quedan separados, se consultan y se buscan" time="0.001171" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-03: edición del código de un ejemplar y control de duplicados y permisos" time="0.000098" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="HU-03/HU-07: una copia reservada o prestada no permite editar su código" time="0.000118" classname="test" failure="failed running before hook">
+		<failure type="hookFailed" message="failed running before hook">
+[Error [ERR_TEST_FAILURE]: failed running before hook] {
+  code: 'ERR_TEST_FAILURE',
+  failureType: 'hookFailed',
+  cause: Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+}
+		</failure>
+	</testcase>
+	<testcase name="UT-01 | Contraseña válida de 8 caracteres" time="0.000990" classname="test"/>
+	<testcase name="UT-02 | Contraseña válida de 10 caracteres" time="0.000222" classname="test"/>
+	<testcase name="UT-03 | Contraseña de 7 caracteres rechazada" time="0.000589" classname="test"/>
+	<testcase name="UT-04 | Contraseña de 11 caracteres rechazada" time="0.000179" classname="test"/>
+	<testcase name="UT-05 | Contraseña con símbolo rechazada" time="0.000121" classname="test"/>
+	<testcase name="UT-06 | Correo institucional normalizado" time="0.000166" classname="test"/>
+	<testcase name="UT-07 | Correo externo rechazado" time="0.000142" classname="test"/>
+	<testcase name="UT-08 | Ciclo 14 válido para un plan de 14" time="0.000118" classname="test"/>
+	<testcase name="UT-09 | Ciclo 11 inválido para un plan de 10" time="0.000890" classname="test"/>
+	<testcase name="UT-10 | Fecha de calendario inexistente" time="0.000893" classname="test"/>
+	<testcase name="UT-11 | Siete días adicionales desde la fecha anterior" time="0.000281" classname="test"/>
+	<!-- tests 71 -->
+	<!-- suites 0 -->
+	<!-- pass 34 -->
+	<!-- fail 37 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 856.703717 -->
+</testsuites>

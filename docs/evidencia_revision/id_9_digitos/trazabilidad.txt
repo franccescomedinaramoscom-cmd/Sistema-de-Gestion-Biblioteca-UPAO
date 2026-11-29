@@ -1,0 +1,1 @@
+Trazabilidad estática: 75 casos, 20 historias.

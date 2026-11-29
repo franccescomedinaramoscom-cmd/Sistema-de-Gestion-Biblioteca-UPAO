@@ -1,0 +1,34 @@
+Node v22.16.0
+Fecha UTC: 2026-11-27T19:55:11.294Z
+Código de salida: 0
+
+✔ Contraseñas de 8 a 10 caracteres alfanuméricos (1.034768ms)
+✔ La contraseña se guarda protegida y puede comprobarse (113.587305ms)
+✔ Correo institucional y códigos únicos normalizados (0.384003ms)
+✔ Los ciclos deben ser enteros dentro del plan (0.237078ms)
+✔ Las fechas de vencimiento se verifican sin adelantar días (0.833062ms)
+✔ Formato de correo de estudiante relacionado con ambos apellidos (0.475137ms)
+✔ HU-07 | Préstamo inicial: acepta 5 y exactamente 7 días (0.15003ms)
+✔ HU-07 | Préstamo inicial: rechaza 8, 29, 36 y 90 días (0.615183ms)
+✔ HU-07 | Préstamo inicial: rechaza fecha anterior o inexistente (0.323624ms)
+✔ HU-01 | ID válido conserva los tres ceros iniciales (0.417262ms)
+✔ HU-01 / HU-02 / HU-14 | Rechaza ID sin prefijo, letras, espacios y longitud incorrecta (0.442178ms)
+✔ UT-01 | Contraseña válida de 8 caracteres (0.734037ms)
+✔ UT-02 | Contraseña válida de 10 caracteres (0.169599ms)
+✔ UT-03 | Contraseña de 7 caracteres rechazada (0.470851ms)
+✔ UT-04 | Contraseña de 11 caracteres rechazada (0.118103ms)
+✔ UT-05 | Contraseña con símbolo rechazada (0.10235ms)
+✔ UT-06 | Correo institucional normalizado (0.141958ms)
+✔ UT-07 | Correo externo rechazado (0.135008ms)
+✔ UT-08 | Ciclo 14 válido para un plan de 14 (0.113456ms)
+✔ UT-09 | Ciclo 11 inválido para un plan de 10 (0.275033ms)
+✔ UT-10 | Fecha de calendario inexistente (0.581062ms)
+✔ UT-11 | Siete días adicionales desde la fecha anterior (0.193745ms)
+ℹ tests 22
+ℹ suites 0
+ℹ pass 22
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 179.598029

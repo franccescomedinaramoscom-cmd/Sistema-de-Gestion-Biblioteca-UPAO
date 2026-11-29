@@ -1,0 +1,2 @@
+import {readFileSync} from 'node:fs';import {spawnSync} from 'node:child_process';
+const id=process.argv[2];const cat=JSON.parse(readFileSync('docs/casos-trazables.json','utf8'));const c=cat.find(x=>x.id===id);if(!c){console.error('CP no encontrado: '+id);process.exit(2)}console.log(c.id+' | '+c.titulo+' | '+c.archivo);const p=spawnSync(process.execPath,['--test','--test-name-pattern=^'+id+' \\|',c.archivo],{stdio:'inherit'});process.exitCode=p.status??1;

@@ -1,0 +1,244 @@
+TAP version 13
+# (node:2379) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: libro inicial de demostración conserva autores separados
+ok 1 - libro inicial de demostración conserva autores separados
+  ---
+  duration_ms: 2.127635
+  type: 'test'
+  ...
+# Subtest: XLSX real contiene las seis columnas, códigos y tildes
+ok 2 - XLSX real contiene las seis columnas, códigos y tildes
+  ---
+  duration_ms: 5.354463
+  type: 'test'
+  ...
+# Subtest: no acepta CSV renombrado ni texto plano por el importador
+ok 3 - no acepta CSV renombrado ni texto plano por el importador
+  ---
+  duration_ms: 0.713422
+  type: 'test'
+  ...
+# Subtest: vista previa XLSX solo consulta y bloquea permisos de estudiante
+ok 4 - vista previa XLSX solo consulta y bloquea permisos de estudiante
+  ---
+  duration_ms: 3.249154
+  type: 'test'
+  ...
+# Subtest: valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo
+ok 5 - valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo
+  ---
+  duration_ms: 6.244858
+  type: 'test'
+  ...
+# Subtest: importa Excel sin confirmación manual, activa padrón y conserva trazabilidad
+ok 6 - importa Excel sin confirmación manual, activa padrón y conserva trazabilidad
+  ---
+  duration_ms: 48.50625
+  type: 'test'
+  ...
+# Subtest: actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos
+ok 7 - actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos
+  ---
+  duration_ms: 4.197701
+  type: 'test'
+  ...
+# Subtest: guarda ubicación exacta y el historial sin alterar otros ejemplares
+ok 8 - guarda ubicación exacta y el historial sin alterar otros ejemplares
+  ---
+  duration_ms: 2.203025
+  type: 'test'
+  ...
+# Subtest: alertas no sancionan automáticamente y reportes no duplican copias
+ok 9 - alertas no sancionan automáticamente y reportes no duplican copias
+  ---
+  duration_ms: 16.717968
+  type: 'test'
+  ...
+# Subtest: vencido ayer alerta; vence hoy no; las alertas no crean sanciones
+ok 10 - vencido ayer alerta; vence hoy no; las alertas no crean sanciones
+  ---
+  duration_ms: 8.805375
+  type: 'test'
+  ...
+# Subtest: administrador corrige una sanción con motivo y conserva historial
+ok 11 - administrador corrige una sanción con motivo y conserva historial
+  ---
+  duration_ms: 2.271477
+  type: 'test'
+  ...
+# Subtest: CP-17-03 | las alertas distinguen pérdida y atraso sin duplicación (aislada)
+ok 12 - CP-17-03 | las alertas distinguen pérdida y atraso sin duplicación (aislada)
+  ---
+  duration_ms: 3.91995
+  type: 'test'
+  ...
+# (node:2380) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: el archivo rechazado no registra alumnos ni lotes (todo o nada)
+ok 13 - el archivo rechazado no registra alumnos ni lotes (todo o nada)
+  ---
+  duration_ms: 10.820218
+  type: 'test'
+  ...
+# Subtest: un código ocupado por administrador o bibliotecario nunca se reusa para alumno
+ok 14 - un código ocupado por administrador o bibliotecario nunca se reusa para alumno
+  ---
+  duration_ms: 2.818525
+  type: 'test'
+  ...
+# Subtest: rechaza correo institucional que pertenece a otra cuenta aunque cambie el código
+ok 15 - rechaza correo institucional que pertenece a otra cuenta aunque cambie el código
+  ---
+  duration_ms: 4.202289
+  type: 'test'
+  ...
+# Subtest: un clic importa todo el lote sin confirmar, nuevos activos en padrón
+ok 16 - un clic importa todo el lote sin confirmar, nuevos activos en padrón
+  ---
+  duration_ms: 50.474774
+  type: 'test'
+  ...
+# Subtest: Padrón nuevo conserva ausentes activos y no reactiva cuentas inactivas
+ok 17 - Padrón nuevo conserva ausentes activos y no reactiva cuentas inactivas
+  ---
+  duration_ms: 58.017485
+  type: 'test'
+  ...
+# (node:2381) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: CP-02-04 | Excel entregado: parser, vista previa, aplicación y repetición (aislada)
+ok 18 - CP-02-04 | Excel entregado: parser, vista previa, aplicación y repetición (aislada)
+  ---
+  duration_ms: 100.253294
+  type: 'test'
+  ...
+# Subtest: Contraseñas de 8 a 10 caracteres alfanuméricos
+ok 19 - Contraseñas de 8 a 10 caracteres alfanuméricos
+  ---
+  duration_ms: 1.208209
+  type: 'test'
+  ...
+# Subtest: La contraseña se guarda protegida y puede comprobarse
+ok 20 - La contraseña se guarda protegida y puede comprobarse
+  ---
+  duration_ms: 136.256164
+  type: 'test'
+  ...
+# Subtest: Correo institucional y códigos únicos normalizados
+ok 21 - Correo institucional y códigos únicos normalizados
+  ---
+  duration_ms: 0.647244
+  type: 'test'
+  ...
+# Subtest: Los ciclos deben ser enteros dentro del plan
+ok 22 - Los ciclos deben ser enteros dentro del plan
+  ---
+  duration_ms: 0.225364
+  type: 'test'
+  ...
+# Subtest: Las fechas de vencimiento se verifican sin adelantar días
+ok 23 - Las fechas de vencimiento se verifican sin adelantar días
+  ---
+  duration_ms: 0.709095
+  type: 'test'
+  ...
+# Subtest: Formato de correo de estudiante relacionado con ambos apellidos
+ok 24 - Formato de correo de estudiante relacionado con ambos apellidos
+  ---
+  duration_ms: 0.599943
+  type: 'test'
+  ...
+# Subtest: HU-07 | Préstamo inicial: acepta 5 y exactamente 7 días
+ok 25 - HU-07 | Préstamo inicial: acepta 5 y exactamente 7 días
+  ---
+  duration_ms: 0.175538
+  type: 'test'
+  ...
+# Subtest: HU-07 | Préstamo inicial: rechaza 8, 29, 36 y 90 días
+ok 26 - HU-07 | Préstamo inicial: rechaza 8, 29, 36 y 90 días
+  ---
+  duration_ms: 0.751488
+  type: 'test'
+  ...
+# Subtest: HU-07 | Préstamo inicial: rechaza fecha anterior o inexistente
+ok 27 - HU-07 | Préstamo inicial: rechaza fecha anterior o inexistente
+  ---
+  duration_ms: 0.354834
+  type: 'test'
+  ...
+# Subtest: UT-01 | Contraseña válida de 8 caracteres
+ok 28 - UT-01 | Contraseña válida de 8 caracteres
+  ---
+  duration_ms: 1.275055
+  type: 'test'
+  ...
+# Subtest: UT-02 | Contraseña válida de 10 caracteres
+ok 29 - UT-02 | Contraseña válida de 10 caracteres
+  ---
+  duration_ms: 0.376398
+  type: 'test'
+  ...
+# Subtest: UT-03 | Contraseña de 7 caracteres rechazada
+ok 30 - UT-03 | Contraseña de 7 caracteres rechazada
+  ---
+  duration_ms: 1.010913
+  type: 'test'
+  ...
+# Subtest: UT-04 | Contraseña de 11 caracteres rechazada
+ok 31 - UT-04 | Contraseña de 11 caracteres rechazada
+  ---
+  duration_ms: 0.177047
+  type: 'test'
+  ...
+# Subtest: UT-05 | Contraseña con símbolo rechazada
+ok 32 - UT-05 | Contraseña con símbolo rechazada
+  ---
+  duration_ms: 0.121952
+  type: 'test'
+  ...
+# Subtest: UT-06 | Correo institucional normalizado
+ok 33 - UT-06 | Correo institucional normalizado
+  ---
+  duration_ms: 0.300253
+  type: 'test'
+  ...
+# Subtest: UT-07 | Correo externo rechazado
+ok 34 - UT-07 | Correo externo rechazado
+  ---
+  duration_ms: 0.239047
+  type: 'test'
+  ...
+# Subtest: UT-08 | Ciclo 14 válido para un plan de 14
+ok 35 - UT-08 | Ciclo 14 válido para un plan de 14
+  ---
+  duration_ms: 0.451872
+  type: 'test'
+  ...
+# Subtest: UT-09 | Ciclo 11 inválido para un plan de 10
+ok 36 - UT-09 | Ciclo 11 inválido para un plan de 10
+  ---
+  duration_ms: 0.849715
+  type: 'test'
+  ...
+# Subtest: UT-10 | Fecha de calendario inexistente
+ok 37 - UT-10 | Fecha de calendario inexistente
+  ---
+  duration_ms: 1.069066
+  type: 'test'
+  ...
+# Subtest: UT-11 | Siete días adicionales desde la fecha anterior
+ok 38 - UT-11 | Siete días adicionales desde la fecha anterior
+  ---
+  duration_ms: 0.26885
+  type: 'test'
+  ...
+1..38
+# tests 38
+# suites 0
+# pass 38
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 692.322084

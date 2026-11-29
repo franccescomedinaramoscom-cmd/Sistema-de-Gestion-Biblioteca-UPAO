@@ -1,0 +1,48 @@
+(node:4156) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ libro inicial de demostración conserva autores separados (2.412782ms)
+✔ XLSX real contiene las seis columnas, códigos y tildes (5.29563ms)
+✔ no acepta CSV renombrado ni texto plano por el importador (0.828919ms)
+✔ vista previa XLSX solo consulta y bloquea permisos de estudiante (4.900473ms)
+✔ valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo (4.938695ms)
+✔ importa Excel sin confirmación manual, activa padrón y conserva trazabilidad (64.66466ms)
+✔ actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos (6.07913ms)
+✔ guarda ubicación exacta y el historial sin alterar otros ejemplares (2.518474ms)
+✔ alertas no sancionan automáticamente y reportes no duplican copias (26.343148ms)
+✔ vencido ayer alerta; vence hoy no; las alertas no crean sanciones (6.363432ms)
+✔ administrador corrige una sanción con motivo y conserva historial (4.003291ms)
+✔ CP-17-03 | las alertas distinguen pérdida y atraso sin duplicación (aislada) (3.413706ms)
+(node:4157) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ el archivo rechazado no registra alumnos ni lotes (todo o nada) (7.965373ms)
+✔ un código ocupado por administrador o bibliotecario nunca se reusa para alumno (1.760017ms)
+✔ rechaza correo institucional que pertenece a otra cuenta aunque cambie el código (2.503569ms)
+✔ un clic importa todo el lote sin confirmar, nuevos activos en padrón (42.017357ms)
+(node:4158) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ CP-02-04 | Excel entregado: parser, vista previa, aplicación y repetición (aislada) (146.063391ms)
+✔ Contraseñas de 8 a 10 caracteres alfanuméricos (1.219912ms)
+✔ La contraseña se guarda protegida y puede comprobarse (127.537206ms)
+✔ Correo institucional y códigos únicos normalizados (0.413735ms)
+✔ Los ciclos deben ser enteros dentro del plan (0.219712ms)
+✔ Las fechas de vencimiento se verifican sin adelantar días (0.599364ms)
+✔ Formato de correo de estudiante relacionado con ambos apellidos (0.712848ms)
+✔ UT-01 | Contraseña válida de 8 caracteres (1.159211ms)
+✔ UT-02 | Contraseña válida de 10 caracteres (0.44018ms)
+✔ UT-03 | Contraseña de 7 caracteres rechazada (0.799847ms)
+✔ UT-04 | Contraseña de 11 caracteres rechazada (0.130821ms)
+✔ UT-05 | Contraseña con símbolo rechazada (0.116182ms)
+✔ UT-06 | Correo institucional normalizado (0.237235ms)
+✔ UT-07 | Correo externo rechazado (0.14587ms)
+✔ UT-08 | Ciclo 14 válido para un plan de 14 (0.164858ms)
+✔ UT-09 | Ciclo 11 inválido para un plan de 10 (0.302966ms)
+✔ UT-10 | Fecha de calendario inexistente (0.944186ms)
+✔ UT-11 | Siete días adicionales desde la fecha anterior (0.213222ms)
+ℹ tests 34
+ℹ suites 0
+ℹ pass 34
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 610.876582

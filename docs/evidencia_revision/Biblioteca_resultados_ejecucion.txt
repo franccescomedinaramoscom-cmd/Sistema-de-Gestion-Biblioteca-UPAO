@@ -1,0 +1,954 @@
+
+> biblioteca-upao@2.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# Subtest: HU-09: cambiar clave invalida sesiones y mantiene regla 8-10
+not ok 1 - HU-09: cambiar clave invalida sesiones y mantiene regla 8-10
+  ---
+  duration_ms: 10.182659
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:33:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: Preparación: crear libro y préstamo para pruebas avanzadas
+not ok 2 - Preparación: crear libro y préstamo para pruebas avanzadas
+  ---
+  duration_ms: 2.117645
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:45:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-10: historial privado con fechas y búsqueda por código
+not ok 3 - HU-10: historial privado con fechas y búsqueda por código
+  ---
+  duration_ms: 0.076874
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:53:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-11: sanción bloquea solicitudes/entrega pero no devolución
+not ok 4 - HU-11: sanción bloquea solicitudes/entrega pero no devolución
+  ---
+  duration_ms: 0.043044
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:62:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-12: renovación única, rechazo por demanda de otros estudiantes
+not ok 5 - HU-12: renovación única, rechazo por demanda de otros estudiantes
+  ---
+  duration_ms: 0.05682
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:74:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-13: pérdida única, impide solicitudes y recuperación mantiene trazabilidad
+not ok 6 - HU-13: pérdida única, impide solicitudes y recuperación mantiene trazabilidad
+  ---
+  duration_ms: 0.035869
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:88:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-14: cuentas, permiso de admin, unicidad y no eliminar último administrador
+not ok 7 - HU-14: cuentas, permiso de admin, unicidad y no eliminar último administrador
+  ---
+  duration_ms: 0.133683
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:103:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-15: carreras 1..20, duplicados y no bajar ciclo bajo estudiantes
+not ok 8 - HU-15: carreras 1..20, duplicados y no bajar ciclo bajo estudiantes
+  ---
+  duration_ms: 0.04018
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:121:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-16/17: inventario cuadra y los vencidos no incluyen hoy
+not ok 9 - HU-16/17: inventario cuadra y los vencidos no incluyen hoy
+  ---
+  duration_ms: 0.403148
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:131:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-18/19/20: permisos, filtro inclusivo, CSV seguro, indicadores consistentes
+not ok 10 - HU-18/19/20: permisos, filtro inclusivo, CSV seguro, indicadores consistentes
+  ---
+  duration_ms: 0.158653
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:147:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-13 automático: 29 días no, a 30 días registra una sola vez
+not ok 11 - HU-13 automático: 29 días no, a 30 días registra una sola vez
+  ---
+  duration_ms: 0.037818
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:163:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-19: CSV conserva tildes y neutraliza fórmulas de Excel
+not ok 12 - HU-19: CSV conserva tildes y neutraliza fórmulas de Excel
+  ---
+  duration_ms: 0.031789
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:178:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+not ok 13 - /tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js
+  ---
+  duration_ms: 0.43797
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:18:1'
+  failureType: 'hookFailed'
+  error: "Cannot read properties of undefined (reading 'close')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:18:43
+    new Promise (<anonymous>)
+    TestContext.<anonymous> (file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/avanzado.test.js:18:23)
+    TestHook.runInAsyncScope (node:async_hooks:214:14)
+    TestHook.run (node:internal/test_runner/test:1047:25)
+    TestHook.run (node:internal/test_runner/test:1354:18)
+    TestHook.run (node:internal/util:559:20)
+    Test.runHook (node:internal/test_runner/test:965:20)
+    after (node:internal/test_runner/test:1005:20)
+    Test.run (node:internal/test_runner/test:1070:13)
+  ...
+# (node:680) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:681) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Carreras: solo el administrador puede consultar gestion, historial o realizar cambios
+not ok 14 - Carreras: solo el administrador puede consultar gestion, historial o realizar cambios
+  ---
+  duration_ms: 10.552434
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/carreras_trazabilidad.test.js:34:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: Carreras: alta aumenta el total y agrega registro de auditoria con responsable
+not ok 15 - Carreras: alta aumenta el total y agrega registro de auditoria con responsable
+  ---
+  duration_ms: 1.498285
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/carreras_trazabilidad.test.js:45:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: Carreras: cambios de nombre conservan estudiantes y cambios de ciclos no invalidan matrículas
+not ok 16 - Carreras: cambios de nombre conservan estudiantes y cambios de ciclos no invalidan matrículas
+  ---
+  duration_ms: 0.07915
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/carreras_trazabilidad.test.js:60:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: Carreras: el historial persiste en SQLite y no se pierde al abrir otra conexión
+not ok 17 - Carreras: el historial persiste en SQLite y no se pierde al abrir otra conexión
+  ---
+  duration_ms: 0.046705
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/carreras_trazabilidad.test.js:89:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+not ok 18 - /tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/carreras_trazabilidad.test.js
+  ---
+  duration_ms: 0.181433
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/carreras_trazabilidad.test.js:32:1'
+  failureType: 'hookFailed'
+  error: "Cannot read properties of undefined (reading 'close')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/carreras_trazabilidad.test.js:32:51
+    new Promise (<anonymous>)
+    TestContext.<anonymous> (file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/carreras_trazabilidad.test.js:32:23)
+    TestHook.runInAsyncScope (node:async_hooks:214:14)
+    TestHook.run (node:internal/test_runner/test:1047:25)
+    TestHook.run (node:internal/test_runner/test:1354:18)
+    TestHook.run (node:internal/util:559:20)
+    Test.runHook (node:internal/test_runner/test:965:20)
+    after (node:internal/test_runner/test:1005:20)
+    Test.run (node:internal/test_runner/test:1070:13)
+  ...
+# Subtest: Registro exige correo coherente con nombre y dos apellidos
+not ok 19 - Registro exige correo coherente con nombre y dos apellidos
+  ---
+  duration_ms: 18.535299
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/correos_institucionales.test.js:26:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: Migración de cuentas demo antiguas sin alterar otros registros
+not ok 20 - Migración de cuentas demo antiguas sin alterar otros registros
+  ---
+  duration_ms: 1.596911
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/correos_institucionales.test.js:35:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+not ok 21 - /tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/correos_institucionales.test.js
+  ---
+  duration_ms: 0.473532
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/correos_institucionales.test.js:21:1'
+  failureType: 'hookFailed'
+  error: "Cannot read properties of undefined (reading 'close')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/correos_institucionales.test.js:21:43
+    new Promise (<anonymous>)
+    TestContext.<anonymous> (file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/correos_institucionales.test.js:21:23)
+    TestHook.runInAsyncScope (node:async_hooks:214:14)
+    TestHook.run (node:internal/test_runner/test:1047:25)
+    TestHook.run (node:internal/test_runner/test:1354:18)
+    TestHook.run (node:internal/util:559:20)
+    Test.runHook (node:internal/test_runner/test:965:20)
+    after (node:internal/test_runner/test:1005:20)
+    Test.run (node:internal/test_runner/test:1070:13)
+  ...
+# (node:683) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: HU-01: entrar, contraseñas protegidas y prohibición de otra función
+not ok 22 - HU-01: entrar, contraseñas protegidas y prohibición de otra función
+  ---
+  duration_ms: 9.015605
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:39:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-02: registros válidos, contraseñas 8-10, correos y ciclos
+not ok 23 - HU-02: registros válidos, contraseñas 8-10, correos y ciclos
+  ---
+  duration_ms: 2.866671
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:51:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-03/04: libro, copias únicas, búsqueda y disponibilidad
+not ok 24 - HU-03/04: libro, copias únicas, búsqueda y disponibilidad
+  ---
+  duration_ms: 0.074262
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:66:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-05/06: solicitud pendiente no reserva, aprobar sí, cancelar libera
+not ok 25 - HU-05/06: solicitud pendiente no reserva, aprobar sí, cancelar libera
+  ---
+  duration_ms: 0.044477
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:76:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-07/08: nuevo pedido, entrega única, devolución única y mantenimiento
+not ok 26 - HU-07/08: nuevo pedido, entrega única, devolución única y mantenimiento
+  ---
+  duration_ms: 0.060452
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:92:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: Protecciones: no baja con préstamo abierto, baja de copia reservada ni doble entrega
+not ok 27 - Protecciones: no baja con préstamo abierto, baja de copia reservada ni doble entrega
+  ---
+  duration_ms: 0.035024
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:114:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: Sprint 2: dos aprobaciones no pueden reservar el mismo ejemplar
+not ok 28 - Sprint 2: dos aprobaciones no pueden reservar el mismo ejemplar
+  ---
+  duration_ms: 0.139654
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:126:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: Límite de 3: pedidos, reservas y préstamos; cancelar y devolver liberan lugar
+not ok 29 - Límite de 3: pedidos, reservas y préstamos; cancelar y devolver liberan lugar
+  ---
+  duration_ms: 0.043175
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:140:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: SQLite conserva los registros en disco al abrir otra conexión
+not ok 30 - SQLite conserva los registros en disco al abrir otra conexión
+  ---
+  duration_ms: 0.232413
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:201:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-01: cerrar sesión realmente invalida el acceso anterior
+not ok 31 - HU-01: cerrar sesión realmente invalida el acceso anterior
+  ---
+  duration_ms: 0.141464
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:210:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: Permisos: el administrador puede gestionar estudiantes, pero no modificar libros
+not ok 32 - Permisos: el administrador puede gestionar estudiantes, pero no modificar libros
+  ---
+  duration_ms: 0.037938
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:216:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-06: rechazo requiere motivo, deja el libro libre y no se duplica
+not ok 33 - HU-06: rechazo requiere motivo, deja el libro libre y no se duplica
+  ---
+  duration_ms: 0.031175
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:225:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-03: copia en mantenimiento o de baja no está disponible
+not ok 34 - HU-03: copia en mantenimiento o de baja no está disponible
+  ---
+  duration_ms: 0.027025
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:243:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+not ok 35 - /tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js
+  ---
+  duration_ms: 0.230729
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:21:1'
+  failureType: 'hookFailed'
+  error: "Cannot read properties of undefined (reading 'close')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:21:48
+    new Promise (<anonymous>)
+    TestContext.<anonymous> (file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/funcional.test.js:21:23)
+    TestHook.runInAsyncScope (node:async_hooks:214:14)
+    TestHook.run (node:internal/test_runner/test:1047:25)
+    TestHook.run (node:internal/test_runner/test:1354:18)
+    TestHook.run (node:internal/util:559:20)
+    Test.runHook (node:internal/test_runner/test:965:20)
+    after (node:internal/test_runner/test:1005:20)
+    Test.run (node:internal/test_runner/test:1070:13)
+  ...
+# (node:713) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# (node:719) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: libro inicial de demostración conserva autores separados
+ok 36 - libro inicial de demostración conserva autores separados
+  ---
+  duration_ms: 1.787866
+  type: 'test'
+  ...
+# Subtest: XLSX real contiene las seis columnas, códigos y tildes
+ok 37 - XLSX real contiene las seis columnas, códigos y tildes
+  ---
+  duration_ms: 4.253628
+  type: 'test'
+  ...
+# Subtest: no acepta CSV renombrado ni texto plano por el importador
+ok 38 - no acepta CSV renombrado ni texto plano por el importador
+  ---
+  duration_ms: 0.892958
+  type: 'test'
+  ...
+# Subtest: vista previa XLSX solo consulta y bloquea permisos de estudiante
+ok 39 - vista previa XLSX solo consulta y bloquea permisos de estudiante
+  ---
+  duration_ms: 2.701018
+  type: 'test'
+  ...
+# Subtest: valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo
+ok 40 - valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo
+  ---
+  duration_ms: 4.393884
+  type: 'test'
+  ...
+# Subtest: importa Excel sin confirmación manual, activa padrón y conserva trazabilidad
+ok 41 - importa Excel sin confirmación manual, activa padrón y conserva trazabilidad
+  ---
+  duration_ms: 44.352219
+  type: 'test'
+  ...
+# Subtest: actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos
+ok 42 - actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos
+  ---
+  duration_ms: 4.369191
+  type: 'test'
+  ...
+# Subtest: guarda ubicación exacta y el historial sin alterar otros ejemplares
+ok 43 - guarda ubicación exacta y el historial sin alterar otros ejemplares
+  ---
+  duration_ms: 2.269994
+  type: 'test'
+  ...
+# Subtest: alertas no sancionan automáticamente y reportes no duplican copias
+ok 44 - alertas no sancionan automáticamente y reportes no duplican copias
+  ---
+  duration_ms: 35.594618
+  type: 'test'
+  ...
+# Subtest: vencido ayer alerta; vence hoy no; las alertas no crean sanciones
+ok 45 - vencido ayer alerta; vence hoy no; las alertas no crean sanciones
+  ---
+  duration_ms: 6.257595
+  type: 'test'
+  ...
+# Subtest: administrador corrige una sanción con motivo y conserva historial
+ok 46 - administrador corrige una sanción con motivo y conserva historial
+  ---
+  duration_ms: 1.953293
+  type: 'test'
+  ...
+# (node:721) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: el archivo rechazado no registra alumnos ni lotes (todo o nada)
+ok 47 - el archivo rechazado no registra alumnos ni lotes (todo o nada)
+  ---
+  duration_ms: 8.498301
+  type: 'test'
+  ...
+# Subtest: un código ocupado por administrador o bibliotecario nunca se reusa para alumno
+ok 48 - un código ocupado por administrador o bibliotecario nunca se reusa para alumno
+  ---
+  duration_ms: 2.42056
+  type: 'test'
+  ...
+# Subtest: rechaza correo institucional que pertenece a otra cuenta aunque cambie el código
+ok 49 - rechaza correo institucional que pertenece a otra cuenta aunque cambie el código
+  ---
+  duration_ms: 4.036532
+  type: 'test'
+  ...
+# Subtest: un clic importa todo el lote sin confirmar, nuevos activos en padrón
+ok 50 - un clic importa todo el lote sin confirmar, nuevos activos en padrón
+  ---
+  duration_ms: 40.408292
+  type: 'test'
+  ...
+# Subtest: Contraseñas de 8 a 10 caracteres alfanuméricos
+ok 51 - Contraseñas de 8 a 10 caracteres alfanuméricos
+  ---
+  duration_ms: 1.061899
+  type: 'test'
+  ...
+# Subtest: La contraseña se guarda protegida y puede comprobarse
+ok 52 - La contraseña se guarda protegida y puede comprobarse
+  ---
+  duration_ms: 139.958932
+  type: 'test'
+  ...
+# Subtest: Correo institucional y códigos únicos normalizados
+ok 53 - Correo institucional y códigos únicos normalizados
+  ---
+  duration_ms: 0.34792
+  type: 'test'
+  ...
+# Subtest: Los ciclos deben ser enteros dentro del plan
+ok 54 - Los ciclos deben ser enteros dentro del plan
+  ---
+  duration_ms: 0.295956
+  type: 'test'
+  ...
+# Subtest: Las fechas de vencimiento se verifican sin adelantar días
+ok 55 - Las fechas de vencimiento se verifican sin adelantar días
+  ---
+  duration_ms: 0.655613
+  type: 'test'
+  ...
+# Subtest: Formato de correo de estudiante relacionado con ambos apellidos
+ok 56 - Formato de correo de estudiante relacionado con ambos apellidos
+  ---
+  duration_ms: 0.680349
+  type: 'test'
+  ...
+# Subtest: HU-01: los tres roles acceden y el servidor mantiene sus permisos
+not ok 57 - HU-01: los tres roles acceden y el servidor mantiene sus permisos
+  ---
+  duration_ms: 8.24874
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/retroalimentacion_profesor.test.js:40:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-03: múltiples autores quedan separados, se consultan y se buscan
+not ok 58 - HU-03: múltiples autores quedan separados, se consultan y se buscan
+  ---
+  duration_ms: 1.316245
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/retroalimentacion_profesor.test.js:49:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-03: edición del código de un ejemplar y control de duplicados y permisos
+not ok 59 - HU-03: edición del código de un ejemplar y control de duplicados y permisos
+  ---
+  duration_ms: 0.080846
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/retroalimentacion_profesor.test.js:67:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+# Subtest: HU-03/HU-07: una copia reservada o prestada no permite editar su código
+not ok 60 - HU-03/HU-07: una copia reservada o prestada no permite editar su código
+  ---
+  duration_ms: 0.091804
+  type: 'test'
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/retroalimentacion_profesor.test.js:79:1'
+  failureType: 'hookFailed'
+  error: "Cannot find package '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/node_modules/express/index.js' imported from /tmp/bib_review/Biblioteca_UPAO_4_Sprints/server/app.js"
+  code: 'ERR_MODULE_NOT_FOUND'
+  stack: |-
+    legacyMainResolve (node:internal/modules/esm/resolve:204:26)
+    packageResolve (node:internal/modules/esm/resolve:778:12)
+    moduleResolve (node:internal/modules/esm/resolve:854:18)
+    defaultResolve (node:internal/modules/esm/resolve:984:11)
+    ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    ModuleJob._link (node:internal/modules/esm/module_job:137:49)
+  ...
+not ok 61 - /tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/retroalimentacion_profesor.test.js
+  ---
+  duration_ms: 0.38958
+  location: '/tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/retroalimentacion_profesor.test.js:20:1'
+  failureType: 'hookFailed'
+  error: "Cannot read properties of undefined (reading 'close')"
+  code: 'ERR_TEST_FAILURE'
+  name: 'TypeError'
+  stack: |-
+    file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/retroalimentacion_profesor.test.js:21:34
+    new Promise (<anonymous>)
+    TestContext.<anonymous> (file:///tmp/bib_review/Biblioteca_UPAO_4_Sprints/tests/retroalimentacion_profesor.test.js:21:9)
+    TestHook.runInAsyncScope (node:async_hooks:214:14)
+    TestHook.run (node:internal/test_runner/test:1047:25)
+    TestHook.run (node:internal/test_runner/test:1354:18)
+    TestHook.run (node:internal/util:559:20)
+    Test.runHook (node:internal/test_runner/test:965:20)
+    after (node:internal/test_runner/test:1005:20)
+    Test.run (node:internal/test_runner/test:1070:13)
+  ...
+# (node:757) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+1..61
+# tests 61
+# suites 0
+# pass 21
+# fail 40
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 564.383207

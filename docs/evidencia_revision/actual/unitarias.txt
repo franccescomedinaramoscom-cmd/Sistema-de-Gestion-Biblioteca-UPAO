@@ -1,0 +1,29 @@
+Node v22.16.0
+Fecha UTC: 2026-11-26T01:33:32.222Z
+Código de salida: 0
+
+✔ Contraseñas de 8 a 10 caracteres alfanuméricos (1.152583ms)
+✔ La contraseña se guarda protegida y puede comprobarse (128.062706ms)
+✔ Correo institucional y códigos únicos normalizados (0.38462ms)
+✔ Los ciclos deben ser enteros dentro del plan (0.236469ms)
+✔ Las fechas de vencimiento se verifican sin adelantar días (0.624013ms)
+✔ Formato de correo de estudiante relacionado con ambos apellidos (0.524378ms)
+✔ UT-01 | Contraseña válida de 8 caracteres (0.931629ms)
+✔ UT-02 | Contraseña válida de 10 caracteres (0.211547ms)
+✔ UT-03 | Contraseña de 7 caracteres rechazada (0.631941ms)
+✔ UT-04 | Contraseña de 11 caracteres rechazada (0.136559ms)
+✔ UT-05 | Contraseña con símbolo rechazada (0.109162ms)
+✔ UT-06 | Correo institucional normalizado (0.162335ms)
+✔ UT-07 | Correo externo rechazado (0.14291ms)
+✔ UT-08 | Ciclo 14 válido para un plan de 14 (0.131012ms)
+✔ UT-09 | Ciclo 11 inválido para un plan de 10 (0.262607ms)
+✔ UT-10 | Fecha de calendario inexistente (0.968217ms)
+✔ UT-11 | Siete días adicionales desde la fecha anterior (0.417382ms)
+ℹ tests 17
+ℹ suites 0
+ℹ pass 17
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 201.704824

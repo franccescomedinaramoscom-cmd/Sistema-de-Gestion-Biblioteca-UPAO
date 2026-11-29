@@ -1,0 +1,5 @@
+
+> biblioteca-upao@2.0.0 build
+> vite build
+
+sh: 1: vite: not found

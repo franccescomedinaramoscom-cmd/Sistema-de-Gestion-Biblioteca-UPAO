@@ -1,0 +1,288 @@
+TAP version 13
+# (node:1220) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: La demanda agrupa por libro, incluye extremos del rango y no multiplica por ejemplares
+ok 1 - La demanda agrupa por libro, incluye extremos del rango y no multiplica por ejemplares
+  ---
+  duration_ms: 2.054604
+  type: 'test'
+  ...
+# Subtest: Las rutas de reporte y Excel se limitan a ambos perfiles de personal
+ok 2 - Las rutas de reporte y Excel se limitan a ambos perfiles de personal
+  ---
+  duration_ms: 2.296709
+  type: 'test'
+  ...
+# Subtest: El XLSX exporta solo columnas de demanda, números, texto seguro y encabezados sin resultados
+ok 3 - El XLSX exporta solo columnas de demanda, números, texto seguro y encabezados sin resultados
+  ---
+  duration_ms: 2.011601
+  type: 'test'
+  ...
+# (node:1221) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: libro inicial de demostración conserva autores separados
+ok 4 - libro inicial de demostración conserva autores separados
+  ---
+  duration_ms: 1.514232
+  type: 'test'
+  ...
+# Subtest: XLSX real contiene las seis columnas, códigos y tildes
+ok 5 - XLSX real contiene las seis columnas, códigos y tildes
+  ---
+  duration_ms: 17.836835
+  type: 'test'
+  ...
+# Subtest: no acepta CSV renombrado ni texto plano por el importador
+ok 6 - no acepta CSV renombrado ni texto plano por el importador
+  ---
+  duration_ms: 0.77057
+  type: 'test'
+  ...
+# Subtest: vista previa XLSX solo consulta y bloquea permisos de estudiante
+ok 7 - vista previa XLSX solo consulta y bloquea permisos de estudiante
+  ---
+  duration_ms: 9.600604
+  type: 'test'
+  ...
+# Subtest: valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo
+ok 8 - valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo
+  ---
+  duration_ms: 32.287083
+  type: 'test'
+  ...
+# Subtest: importa Excel sin confirmación manual, activa padrón y conserva trazabilidad
+ok 9 - importa Excel sin confirmación manual, activa padrón y conserva trazabilidad
+  ---
+  duration_ms: 53.561482
+  type: 'test'
+  ...
+# Subtest: actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos
+ok 10 - actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos
+  ---
+  duration_ms: 24.450507
+  type: 'test'
+  ...
+# Subtest: guarda ubicación exacta y el historial sin alterar otros ejemplares
+ok 11 - guarda ubicación exacta y el historial sin alterar otros ejemplares
+  ---
+  duration_ms: 1.546769
+  type: 'test'
+  ...
+# Subtest: alertas no sancionan automáticamente y reportes no duplican copias
+ok 12 - alertas no sancionan automáticamente y reportes no duplican copias
+  ---
+  duration_ms: 18.765798
+  type: 'test'
+  ...
+# Subtest: vencido ayer alerta; vence hoy no; las alertas no crean sanciones
+ok 13 - vencido ayer alerta; vence hoy no; las alertas no crean sanciones
+  ---
+  duration_ms: 5.243191
+  type: 'test'
+  ...
+# Subtest: administrador corrige una sanción con motivo y conserva historial
+ok 14 - administrador corrige una sanción con motivo y conserva historial
+  ---
+  duration_ms: 2.090566
+  type: 'test'
+  ...
+# Subtest: CP-17-03 | las alertas distinguen pérdida y atraso sin duplicación (aislada)
+ok 15 - CP-17-03 | las alertas distinguen pérdida y atraso sin duplicación (aislada)
+  ---
+  duration_ms: 2.141512
+  type: 'test'
+  ...
+# (node:1222) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: el archivo rechazado no registra alumnos ni lotes (todo o nada)
+ok 16 - el archivo rechazado no registra alumnos ni lotes (todo o nada)
+  ---
+  duration_ms: 32.280654
+  type: 'test'
+  ...
+# Subtest: un código ocupado por administrador o bibliotecario nunca se reusa para alumno
+ok 17 - un código ocupado por administrador o bibliotecario nunca se reusa para alumno
+  ---
+  duration_ms: 9.277459
+  type: 'test'
+  ...
+# Subtest: rechaza correo institucional que pertenece a otra cuenta aunque cambie el código
+ok 18 - rechaza correo institucional que pertenece a otra cuenta aunque cambie el código
+  ---
+  duration_ms: 8.701074
+  type: 'test'
+  ...
+# Subtest: un clic importa todo el lote sin confirmar, nuevos activos en padrón
+ok 19 - un clic importa todo el lote sin confirmar, nuevos activos en padrón
+  ---
+  duration_ms: 52.623906
+  type: 'test'
+  ...
+# Subtest: Padrón nuevo conserva ausentes activos y no reactiva cuentas inactivas
+ok 20 - Padrón nuevo conserva ausentes activos y no reactiva cuentas inactivas
+  ---
+  duration_ms: 55.095972
+  type: 'test'
+  ...
+# Subtest: Rechaza padrón con ID sin ceros iniciales y conserva la base
+ok 21 - Rechaza padrón con ID sin ceros iniciales y conserva la base
+  ---
+  duration_ms: 23.0679
+  type: 'test'
+  ...
+# Subtest: bibliotecario importa y queda identificado; estudiante no puede consultar lotes
+ok 22 - bibliotecario importa y queda identificado; estudiante no puede consultar lotes
+  ---
+  duration_ms: 24.647576
+  type: 'test'
+  ...
+# (node:1253) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: CP-02-04 | Excel entregado: parser, vista previa, aplicación y repetición (aislada)
+ok 23 - CP-02-04 | Excel entregado: parser, vista previa, aplicación y repetición (aislada)
+  ---
+  duration_ms: 115.699563
+  type: 'test'
+  ...
+# Subtest: Contraseñas de 8 a 10 caracteres alfanuméricos
+ok 24 - Contraseñas de 8 a 10 caracteres alfanuméricos
+  ---
+  duration_ms: 1.392273
+  type: 'test'
+  ...
+# Subtest: La contraseña se guarda protegida y puede comprobarse
+ok 25 - La contraseña se guarda protegida y puede comprobarse
+  ---
+  duration_ms: 123.720679
+  type: 'test'
+  ...
+# Subtest: Correo institucional y códigos únicos normalizados
+ok 26 - Correo institucional y códigos únicos normalizados
+  ---
+  duration_ms: 0.556536
+  type: 'test'
+  ...
+# Subtest: Los ciclos deben ser enteros dentro del plan
+ok 27 - Los ciclos deben ser enteros dentro del plan
+  ---
+  duration_ms: 0.278178
+  type: 'test'
+  ...
+# Subtest: Las fechas de vencimiento se verifican sin adelantar días
+ok 28 - Las fechas de vencimiento se verifican sin adelantar días
+  ---
+  duration_ms: 0.696602
+  type: 'test'
+  ...
+# Subtest: Formato de correo de estudiante relacionado con ambos apellidos
+ok 29 - Formato de correo de estudiante relacionado con ambos apellidos
+  ---
+  duration_ms: 0.472042
+  type: 'test'
+  ...
+# Subtest: HU-07 | Préstamo inicial: acepta 5 y exactamente 7 días
+ok 30 - HU-07 | Préstamo inicial: acepta 5 y exactamente 7 días
+  ---
+  duration_ms: 0.198211
+  type: 'test'
+  ...
+# Subtest: HU-07 | Préstamo inicial: rechaza 8, 29, 36 y 90 días
+ok 31 - HU-07 | Préstamo inicial: rechaza 8, 29, 36 y 90 días
+  ---
+  duration_ms: 0.94799
+  type: 'test'
+  ...
+# Subtest: HU-07 | Préstamo inicial: rechaza fecha anterior o inexistente
+ok 32 - HU-07 | Préstamo inicial: rechaza fecha anterior o inexistente
+  ---
+  duration_ms: 0.391124
+  type: 'test'
+  ...
+# Subtest: HU-01 | ID válido conserva los tres ceros iniciales
+ok 33 - HU-01 | ID válido conserva los tres ceros iniciales
+  ---
+  duration_ms: 0.392266
+  type: 'test'
+  ...
+# Subtest: HU-01 / HU-02 / HU-14 | Rechaza ID sin prefijo, letras, espacios y longitud incorrecta
+ok 34 - HU-01 / HU-02 / HU-14 | Rechaza ID sin prefijo, letras, espacios y longitud incorrecta
+  ---
+  duration_ms: 0.500965
+  type: 'test'
+  ...
+# Subtest: UT-01 | Contraseña válida de 8 caracteres
+ok 35 - UT-01 | Contraseña válida de 8 caracteres
+  ---
+  duration_ms: 0.802738
+  type: 'test'
+  ...
+# Subtest: UT-02 | Contraseña válida de 10 caracteres
+ok 36 - UT-02 | Contraseña válida de 10 caracteres
+  ---
+  duration_ms: 0.166574
+  type: 'test'
+  ...
+# Subtest: UT-03 | Contraseña de 7 caracteres rechazada
+ok 37 - UT-03 | Contraseña de 7 caracteres rechazada
+  ---
+  duration_ms: 0.575224
+  type: 'test'
+  ...
+# Subtest: UT-04 | Contraseña de 11 caracteres rechazada
+ok 38 - UT-04 | Contraseña de 11 caracteres rechazada
+  ---
+  duration_ms: 0.118805
+  type: 'test'
+  ...
+# Subtest: UT-05 | Contraseña con símbolo rechazada
+ok 39 - UT-05 | Contraseña con símbolo rechazada
+  ---
+  duration_ms: 0.102561
+  type: 'test'
+  ...
+# Subtest: UT-06 | Correo institucional normalizado
+ok 40 - UT-06 | Correo institucional normalizado
+  ---
+  duration_ms: 0.142499
+  type: 'test'
+  ...
+# Subtest: UT-07 | Correo externo rechazado
+ok 41 - UT-07 | Correo externo rechazado
+  ---
+  duration_ms: 0.164432
+  type: 'test'
+  ...
+# Subtest: UT-08 | Ciclo 14 válido para un plan de 14
+ok 42 - UT-08 | Ciclo 14 válido para un plan de 14
+  ---
+  duration_ms: 0.117071
+  type: 'test'
+  ...
+# Subtest: UT-09 | Ciclo 11 inválido para un plan de 10
+ok 43 - UT-09 | Ciclo 11 inválido para un plan de 10
+  ---
+  duration_ms: 0.236737
+  type: 'test'
+  ...
+# Subtest: UT-10 | Fecha de calendario inexistente
+ok 44 - UT-10 | Fecha de calendario inexistente
+  ---
+  duration_ms: 0.668721
+  type: 'test'
+  ...
+# Subtest: UT-11 | Siete días adicionales desde la fecha anterior
+ok 45 - UT-11 | Siete días adicionales desde la fecha anterior
+  ---
+  duration_ms: 0.16385
+  type: 'test'
+  ...
+1..45
+# tests 45
+# suites 0
+# pass 45
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 686.027166

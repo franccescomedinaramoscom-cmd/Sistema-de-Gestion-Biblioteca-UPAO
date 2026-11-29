@@ -1,0 +1,244 @@
+
+> biblioteca-upao@2.0.0 test
+> node --test tests/*.test.js
+
+TAP version 13
+# (node:1906) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: HU-09: cambiar clave invalida sesiones y mantiene regla 8-10
+ok 1 - HU-09: cambiar clave invalida sesiones y mantiene regla 8-10
+  ---
+  duration_ms: 858.88815
+  type: 'test'
+  ...
+# Subtest: Preparación: crear libro y préstamo para pruebas avanzadas
+ok 2 - Preparación: crear libro y préstamo para pruebas avanzadas
+  ---
+  duration_ms: 25.9411
+  type: 'test'
+  ...
+# Subtest: HU-10: historial privado con fechas y búsqueda por código
+ok 3 - HU-10: historial privado con fechas y búsqueda por código
+  ---
+  duration_ms: 9.082425
+  type: 'test'
+  ...
+# Subtest: HU-11: sanción bloquea solicitudes/entrega pero no devolución
+ok 4 - HU-11: sanción bloquea solicitudes/entrega pero no devolución
+  ---
+  duration_ms: 20.604987
+  type: 'test'
+  ...
+# Subtest: HU-12: renovación única, rechazo por demanda de otros estudiantes
+ok 5 - HU-12: renovación única, rechazo por demanda de otros estudiantes
+  ---
+  duration_ms: 22.931123
+  type: 'test'
+  ...
+# Subtest: HU-13: pérdida única, impide solicitudes y recuperación mantiene trazabilidad
+ok 6 - HU-13: pérdida única, impide solicitudes y recuperación mantiene trazabilidad
+  ---
+  duration_ms: 25.071055
+  type: 'test'
+  ...
+# Subtest: HU-14: cuentas, permiso de admin, unicidad y no eliminar último administrador
+ok 7 - HU-14: cuentas, permiso de admin, unicidad y no eliminar último administrador
+  ---
+  duration_ms: 174.962503
+  type: 'test'
+  ...
+# Subtest: HU-15: carreras 1..20, duplicados y no bajar ciclo bajo estudiantes
+ok 8 - HU-15: carreras 1..20, duplicados y no bajar ciclo bajo estudiantes
+  ---
+  duration_ms: 72.234446
+  type: 'test'
+  ...
+# Subtest: HU-16/17: inventario cuadra y los vencidos no incluyen hoy
+ok 9 - HU-16/17: inventario cuadra y los vencidos no incluyen hoy
+  ---
+  duration_ms: 19.220364
+  type: 'test'
+  ...
+# Subtest: HU-18/19/20: permisos, filtro inclusivo, CSV seguro, indicadores consistentes
+ok 10 - HU-18/19/20: permisos, filtro inclusivo, CSV seguro, indicadores consistentes
+  ---
+  duration_ms: 8.643743
+  type: 'test'
+  ...
+# Subtest: HU-13 automático: 29 días no, a 30 días registra una sola vez
+ok 11 - HU-13 automático: 29 días no, a 30 días registra una sola vez
+  ---
+  duration_ms: 16.641016
+  type: 'test'
+  ...
+# Subtest: HU-19: CSV conserva tildes y neutraliza fórmulas de Excel
+ok 12 - HU-19: CSV conserva tildes y neutraliza fórmulas de Excel
+  ---
+  duration_ms: 7.997746
+  type: 'test'
+  ...
+# (node:1907) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: Registro exige correo coherente con nombre y dos apellidos
+ok 13 - Registro exige correo coherente con nombre y dos apellidos
+  ---
+  duration_ms: 459.284557
+  type: 'test'
+  ...
+# Subtest: Migración de cuentas demo antiguas sin alterar otros registros
+ok 14 - Migración de cuentas demo antiguas sin alterar otros registros
+  ---
+  duration_ms: 1.987773
+  type: 'test'
+  ...
+# (node:1908) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: HU-01: entrar, contraseñas protegidas y prohibición de otra función
+ok 15 - HU-01: entrar, contraseñas protegidas y prohibición de otra función
+  ---
+  duration_ms: 569.723527
+  type: 'test'
+  ...
+# Subtest: HU-02: registros válidos, contraseñas 8-10, correos y ciclos
+ok 16 - HU-02: registros válidos, contraseñas 8-10, correos y ciclos
+  ---
+  duration_ms: 82.302811
+  type: 'test'
+  ...
+# Subtest: HU-03/04: libro, copias únicas, búsqueda y disponibilidad
+ok 17 - HU-03/04: libro, copias únicas, búsqueda y disponibilidad
+  ---
+  duration_ms: 9.182696
+  type: 'test'
+  ...
+# Subtest: HU-05/06: solicitud pendiente no reserva, aprobar sí, cancelar libera
+ok 18 - HU-05/06: solicitud pendiente no reserva, aprobar sí, cancelar libera
+  ---
+  duration_ms: 39.319377
+  type: 'test'
+  ...
+# Subtest: HU-07/08: nuevo pedido, entrega única, devolución única y mantenimiento
+ok 19 - HU-07/08: nuevo pedido, entrega única, devolución única y mantenimiento
+  ---
+  duration_ms: 35.306914
+  type: 'test'
+  ...
+# Subtest: Protecciones: no baja con préstamo abierto, baja de copia reservada ni doble entrega
+ok 20 - Protecciones: no baja con préstamo abierto, baja de copia reservada ni doble entrega
+  ---
+  duration_ms: 13.917861
+  type: 'test'
+  ...
+# Subtest: Sprint 2: dos aprobaciones no pueden reservar el mismo ejemplar
+ok 21 - Sprint 2: dos aprobaciones no pueden reservar el mismo ejemplar
+  ---
+  duration_ms: 17.682066
+  type: 'test'
+  ...
+# Subtest: Límite de 3: pedidos, reservas y préstamos; cancelar y devolver liberan lugar
+ok 22 - Límite de 3: pedidos, reservas y préstamos; cancelar y devolver liberan lugar
+  ---
+  duration_ms: 163.520232
+  type: 'test'
+  ...
+# Subtest: SQLite conserva los registros en disco al abrir otra conexión
+ok 23 - SQLite conserva los registros en disco al abrir otra conexión
+  ---
+  duration_ms: 1.056487
+  type: 'test'
+  ...
+# Subtest: HU-01: cerrar sesión realmente invalida el acceso anterior
+ok 24 - HU-01: cerrar sesión realmente invalida el acceso anterior
+  ---
+  duration_ms: 5.456205
+  type: 'test'
+  ...
+# Subtest: Permisos: el administrador puede gestionar estudiantes, pero no modificar libros
+ok 25 - Permisos: el administrador puede gestionar estudiantes, pero no modificar libros
+  ---
+  duration_ms: 52.206611
+  type: 'test'
+  ...
+# Subtest: HU-06: rechazo requiere motivo, deja el libro libre y no se duplica
+ok 26 - HU-06: rechazo requiere motivo, deja el libro libre y no se duplica
+  ---
+  duration_ms: 21.351345
+  type: 'test'
+  ...
+# Subtest: HU-03: copia en mantenimiento o de baja no está disponible
+ok 27 - HU-03: copia en mantenimiento o de baja no está disponible
+  ---
+  duration_ms: 13.153387
+  type: 'test'
+  ...
+# Subtest: Contraseñas de 8 a 10 caracteres alfanuméricos
+ok 28 - Contraseñas de 8 a 10 caracteres alfanuméricos
+  ---
+  duration_ms: 0.844357
+  type: 'test'
+  ...
+# Subtest: La contraseña se guarda protegida y puede comprobarse
+ok 29 - La contraseña se guarda protegida y puede comprobarse
+  ---
+  duration_ms: 135.436469
+  type: 'test'
+  ...
+# Subtest: Correo institucional y códigos únicos normalizados
+ok 30 - Correo institucional y códigos únicos normalizados
+  ---
+  duration_ms: 0.376339
+  type: 'test'
+  ...
+# Subtest: Los ciclos deben ser enteros dentro del plan
+ok 31 - Los ciclos deben ser enteros dentro del plan
+  ---
+  duration_ms: 0.197949
+  type: 'test'
+  ...
+# Subtest: Las fechas de vencimiento se verifican sin adelantar días
+ok 32 - Las fechas de vencimiento se verifican sin adelantar días
+  ---
+  duration_ms: 0.571374
+  type: 'test'
+  ...
+# Subtest: Formato de correo de estudiante relacionado con ambos apellidos
+ok 33 - Formato de correo de estudiante relacionado con ambos apellidos
+  ---
+  duration_ms: 0.435809
+  type: 'test'
+  ...
+# (node:1950) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: HU-01: los tres roles acceden y el servidor mantiene sus permisos
+ok 34 - HU-01: los tres roles acceden y el servidor mantiene sus permisos
+  ---
+  duration_ms: 551.489323
+  type: 'test'
+  ...
+# Subtest: HU-03: múltiples autores quedan separados, se consultan y se buscan
+ok 35 - HU-03: múltiples autores quedan separados, se consultan y se buscan
+  ---
+  duration_ms: 25.01417
+  type: 'test'
+  ...
+# Subtest: HU-03: edición del código de un ejemplar y control de duplicados y permisos
+ok 36 - HU-03: edición del código de un ejemplar y control de duplicados y permisos
+  ---
+  duration_ms: 13.047157
+  type: 'test'
+  ...
+# Subtest: HU-03/HU-07: una copia reservada o prestada no permite editar su código
+ok 37 - HU-03/HU-07: una copia reservada o prestada no permite editar su código
+  ---
+  duration_ms: 26.569679
+  type: 'test'
+  ...
+1..37
+# tests 37
+# suites 0
+# pass 37
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 1420.039218

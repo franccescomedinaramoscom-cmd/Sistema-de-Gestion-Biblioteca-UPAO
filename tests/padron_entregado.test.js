@@ -1,0 +1,25 @@
+import {test,after} from 'node:test';
+import assert from 'node:assert/strict';
+import {mkdtempSync,rmSync,readFileSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
+const dir=mkdtempSync(join(tmpdir(),'upao-excel-entregado-'));process.env.DB_PATH=join(dir,'test.sqlite');
+const {db,uno,transaccion}=await import('../server/db.js');
+const {datosIniciales}=await import('../server/seed.js');
+const {registrarMejoras}=await import('../server/mejoras.js');
+const {leerXLSX}=await import('../server/xlsx_padron.js');
+transaccion(datosIniciales);
+const rutas=new Map(),app={locals:{},get:(p,f)=>rutas.set('GET '+p,f),post:(p,f)=>rutas.set('POST '+p,f),patch:(p,f)=>rutas.set('PATCH '+p,f)};
+registrarMejoras(app,(fn,_priv,roles)=>req=>{if(roles&&!roles.includes(req.u.rol)){const e=Error('Prohibido');e.status=403;throw e;}return fn({u:req.u},{},req)});
+const excel=readFileSync(new URL('./fixtures/padron_entregado.xlsx',import.meta.url)).toString('base64');
+const req={u:uno("SELECT * FROM usuarios WHERE rol='administrador'"),body:{excel,periodo:'2027-I'}};
+test('AUX-02-01 | Excel entregado: parser, vista previa, aplicación y repetición (aislada)',()=>{
+ assert.equal(leerXLSX(excel).length,4);
+ const expected={total:4,nuevos:2,actualizar:2,sin_cambios:0,errores:0};
+ assert.deepEqual(rutas.get('POST /api/padron/vista-previa')(req).resumen,expected);
+ assert.deepEqual(rutas.get('POST /api/padron/aplicar')(req).resumen,expected);
+ assert.equal(uno('SELECT COUNT(*) AS n FROM estudiantes_cambios').n,4);
+ assert.equal(uno('SELECT COUNT(*) AS n FROM padron_lotes').n,1);
+ assert.throws(()=>rutas.get('POST /api/padron/aplicar')(req),{status:409});
+});
+after(()=>{db.close();rmSync(dir,{recursive:true,force:true});});

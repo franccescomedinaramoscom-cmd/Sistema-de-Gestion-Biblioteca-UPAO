@@ -1,0 +1,677 @@
+Node v22.16.0
+Fecha UTC: 2026-11-26T01:34:02.189Z
+Commit Git: sin repositorio disponible
+Código de salida: 1
+
+✖ HU-09: cambiar clave invalida sesiones y mantiene regla 8-10 (11.866186ms)
+✖ Preparación: crear libro y préstamo para pruebas avanzadas (2.264763ms)
+✖ HU-10: historial privado con fechas y búsqueda por código (0.188641ms)
+✖ HU-11: sanción bloquea solicitudes/entrega pero no devolución (0.088913ms)
+✖ HU-12: renovación única, rechazo por demanda de otros estudiantes (0.139139ms)
+✖ HU-13: pérdida única, impide solicitudes y recuperación mantiene trazabilidad (0.058832ms)
+✖ HU-14: cuentas, permiso de admin, unicidad y no eliminar último administrador (0.049755ms)
+✖ HU-15: carreras 1..20, duplicados y no bajar ciclo bajo estudiantes (0.081935ms)
+✖ HU-16/17: inventario cuadra y los vencidos no incluyen hoy (0.409147ms)
+✖ HU-18/19/20: permisos, filtro inclusivo, CSV seguro, indicadores consistentes (0.193069ms)
+✖ HU-13 automático: 29 días no, a 30 días registra una sola vez (0.088556ms)
+✖ HU-19: CSV conserva tildes y neutraliza fórmulas de Excel (0.072557ms)
+(node:6299) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+(node:6300) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✖ Carreras: solo el administrador puede consultar gestion, historial o realizar cambios (11.671144ms)
+✖ Carreras: alta aumenta el total y agrega registro de auditoria con responsable (1.782927ms)
+✖ Carreras: cambios de nombre conservan estudiantes y cambios de ciclos no invalidan matrículas (0.086521ms)
+✖ Carreras: el historial persiste en SQLite y no se pierde al abrir otra conexión (0.051807ms)
+(node:6301) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/package_json_reader:256
+  throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+        ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:854:18)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v22.16.0
+✖ tests/casos_historias.test.js (102.93317ms)
+✖ Registro exige correo coherente con nombre y dos apellidos (8.880115ms)
+✖ Migración de cuentas demo antiguas sin alterar otros registros (0.816294ms)
+(node:6332) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✖ HU-01: entrar, contraseñas protegidas y prohibición de otra función (9.992297ms)
+✖ HU-02: registros válidos, contraseñas 8-10, correos y ciclos (2.082562ms)
+✖ HU-03/04: libro, copias únicas, búsqueda y disponibilidad (0.079306ms)
+✖ HU-05/06: solicitud pendiente no reserva, aprobar sí, cancelar libera (0.07932ms)
+✖ HU-07/08: nuevo pedido, entrega única, devolución única y mantenimiento (0.121481ms)
+✖ Protecciones: no baja con préstamo abierto, baja de copia reservada ni doble entrega (0.042621ms)
+✖ Sprint 2: dos aprobaciones no pueden reservar el mismo ejemplar (0.036656ms)
+✖ Límite de 3: pedidos, reservas y préstamos; cancelar y devolver liberan lugar (0.046686ms)
+✖ SQLite conserva los registros en disco al abrir otra conexión (0.206145ms)
+✖ HU-01: cerrar sesión realmente invalida el acceso anterior (0.189029ms)
+✖ Permisos: el administrador puede gestionar estudiantes, pero no modificar libros (0.074611ms)
+✖ HU-06: rechazo requiere motivo, deja el libro libre y no se duplica (0.034517ms)
+✖ HU-03: copia en mantenimiento o de baja no está disponible (0.028359ms)
+(node:6333) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+node:internal/modules/package_json_reader:256
+  throw new ERR_MODULE_NOT_FOUND(packageName, fileURLToPath(base), null);
+        ^
+
+Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'esbuild' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/tests/interfaz_casos.test.js
+    at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+    at packageResolve (node:internal/modules/esm/resolve:768:81)
+    at moduleResolve (node:internal/modules/esm/resolve:854:18)
+    at defaultResolve (node:internal/modules/esm/resolve:984:11)
+    at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+    at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+    at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+    at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+    at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+  code: 'ERR_MODULE_NOT_FOUND'
+}
+
+Node.js v22.16.0
+✖ tests/interfaz_casos.test.js (56.284574ms)
+(node:6365) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ libro inicial de demostración conserva autores separados (2.676569ms)
+✔ XLSX real contiene las seis columnas, códigos y tildes (5.19914ms)
+✔ no acepta CSV renombrado ni texto plano por el importador (0.944008ms)
+✔ vista previa XLSX solo consulta y bloquea permisos de estudiante (4.099955ms)
+✔ valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo (6.856683ms)
+✔ importa Excel sin confirmación manual, activa padrón y conserva trazabilidad (61.212603ms)
+✔ actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos (3.761881ms)
+✔ guarda ubicación exacta y el historial sin alterar otros ejemplares (3.678984ms)
+✔ alertas no sancionan automáticamente y reportes no duplican copias (24.296912ms)
+✔ vencido ayer alerta; vence hoy no; las alertas no crean sanciones (6.581573ms)
+✔ administrador corrige una sanción con motivo y conserva historial (1.816023ms)
+✔ CP-17-03 | las alertas distinguen pérdida y atraso sin duplicación (aislada) (3.175797ms)
+(node:6372) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ el archivo rechazado no registra alumnos ni lotes (todo o nada) (14.053658ms)
+✔ un código ocupado por administrador o bibliotecario nunca se reusa para alumno (3.585815ms)
+✔ rechaza correo institucional que pertenece a otra cuenta aunque cambie el código (4.384172ms)
+✔ un clic importa todo el lote sin confirmar, nuevos activos en padrón (47.98087ms)
+(node:6373) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ CP-02-04 | Excel entregado: parser, vista previa, aplicación y repetición (aislada) (97.561071ms)
+✔ Contraseñas de 8 a 10 caracteres alfanuméricos (1.376223ms)
+✔ La contraseña se guarda protegida y puede comprobarse (148.319825ms)
+✔ Correo institucional y códigos únicos normalizados (0.571396ms)
+✔ Los ciclos deben ser enteros dentro del plan (0.224846ms)
+✔ Las fechas de vencimiento se verifican sin adelantar días (0.811835ms)
+✔ Formato de correo de estudiante relacionado con ambos apellidos (0.620715ms)
+✖ HU-01: los tres roles acceden y el servidor mantiene sus permisos (9.877696ms)
+✖ HU-03: múltiples autores quedan separados, se consultan y se buscan (1.170577ms)
+✖ HU-03: edición del código de un ejemplar y control de duplicados y permisos (0.098353ms)
+✖ HU-03/HU-07: una copia reservada o prestada no permite editar su código (0.118094ms)
+(node:6409) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ UT-01 | Contraseña válida de 8 caracteres (0.990006ms)
+✔ UT-02 | Contraseña válida de 10 caracteres (0.222192ms)
+✔ UT-03 | Contraseña de 7 caracteres rechazada (0.588616ms)
+✔ UT-04 | Contraseña de 11 caracteres rechazada (0.179113ms)
+✔ UT-05 | Contraseña con símbolo rechazada (0.121286ms)
+✔ UT-06 | Correo institucional normalizado (0.165604ms)
+✔ UT-07 | Correo externo rechazado (0.141879ms)
+✔ UT-08 | Ciclo 14 válido para un plan de 14 (0.118082ms)
+✔ UT-09 | Ciclo 11 inválido para un plan de 10 (0.889714ms)
+✔ UT-10 | Fecha de calendario inexistente (0.89295ms)
+✔ UT-11 | Siete días adicionales desde la fecha anterior (0.280785ms)
+ℹ tests 71
+ℹ suites 0
+ℹ pass 34
+ℹ fail 37
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 856.703717
+
+✖ failing tests:
+
+test at tests/avanzado.test.js:33:1
+✖ HU-09: cambiar clave invalida sesiones y mantiene regla 8-10 (11.866186ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:45:1
+✖ Preparación: crear libro y préstamo para pruebas avanzadas (2.264763ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:53:1
+✖ HU-10: historial privado con fechas y búsqueda por código (0.188641ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:62:1
+✖ HU-11: sanción bloquea solicitudes/entrega pero no devolución (0.088913ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:76:1
+✖ HU-12: renovación única, rechazo por demanda de otros estudiantes (0.139139ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:90:1
+✖ HU-13: pérdida única, impide solicitudes y recuperación mantiene trazabilidad (0.058832ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:105:1
+✖ HU-14: cuentas, permiso de admin, unicidad y no eliminar último administrador (0.049755ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:123:1
+✖ HU-15: carreras 1..20, duplicados y no bajar ciclo bajo estudiantes (0.081935ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:133:1
+✖ HU-16/17: inventario cuadra y los vencidos no incluyen hoy (0.409147ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:149:1
+✖ HU-18/19/20: permisos, filtro inclusivo, CSV seguro, indicadores consistentes (0.193069ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:165:1
+✖ HU-13 automático: 29 días no, a 30 días registra una sola vez (0.088556ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/avanzado.test.js:180:1
+✖ HU-19: CSV conserva tildes y neutraliza fórmulas de Excel (0.072557ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/carreras_trazabilidad.test.js:34:1
+✖ Carreras: solo el administrador puede consultar gestion, historial o realizar cambios (11.671144ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/carreras_trazabilidad.test.js:45:1
+✖ Carreras: alta aumenta el total y agrega registro de auditoria con responsable (1.782927ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/carreras_trazabilidad.test.js:60:1
+✖ Carreras: cambios de nombre conservan estudiantes y cambios de ciclos no invalidan matrículas (0.086521ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/carreras_trazabilidad.test.js:89:1
+✖ Carreras: el historial persiste en SQLite y no se pierde al abrir otra conexión (0.051807ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/casos_historias.test.js:1:1
+✖ tests/casos_historias.test.js (102.93317ms)
+  'test failed'
+
+test at tests/correos_institucionales.test.js:26:1
+✖ Registro exige correo coherente con nombre y dos apellidos (8.880115ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/correos_institucionales.test.js:35:1
+✖ Migración de cuentas demo antiguas sin alterar otros registros (0.816294ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:39:1
+✖ HU-01: entrar, contraseñas protegidas y prohibición de otra función (9.992297ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:51:1
+✖ HU-02: registros válidos, contraseñas 8-10, correos y ciclos (2.082562ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:66:1
+✖ HU-03/04: libro, copias únicas, búsqueda y disponibilidad (0.079306ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:76:1
+✖ HU-05/06: solicitud pendiente no reserva, aprobar sí, cancelar libera (0.07932ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:92:1
+✖ HU-07/08: nuevo pedido, entrega única, devolución única y mantenimiento (0.121481ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:114:1
+✖ Protecciones: no baja con préstamo abierto, baja de copia reservada ni doble entrega (0.042621ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:126:1
+✖ Sprint 2: dos aprobaciones no pueden reservar el mismo ejemplar (0.036656ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:140:1
+✖ Límite de 3: pedidos, reservas y préstamos; cancelar y devolver liberan lugar (0.046686ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:201:1
+✖ SQLite conserva los registros en disco al abrir otra conexión (0.206145ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:210:1
+✖ HU-01: cerrar sesión realmente invalida el acceso anterior (0.189029ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:216:1
+✖ Permisos: el administrador puede gestionar estudiantes, pero no modificar libros (0.074611ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:225:1
+✖ HU-06: rechazo requiere motivo, deja el libro libre y no se duplica (0.034517ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/funcional.test.js:243:1
+✖ HU-03: copia en mantenimiento o de baja no está disponible (0.028359ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/interfaz_casos.test.js:1:1
+✖ tests/interfaz_casos.test.js (56.284574ms)
+  'test failed'
+
+test at tests/retroalimentacion_profesor.test.js:40:1
+✖ HU-01: los tres roles acceden y el servidor mantiene sus permisos (9.877696ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/retroalimentacion_profesor.test.js:49:1
+✖ HU-03: múltiples autores quedan separados, se consultan y se buscan (1.170577ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/retroalimentacion_profesor.test.js:67:1
+✖ HU-03: edición del código de un ejemplar y control de duplicados y permisos (0.098353ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+test at tests/retroalimentacion_profesor.test.js:79:1
+✖ HU-03/HU-07: una copia reservada o prestada no permite editar su código (0.118094ms)
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package 'express' imported from /tmp/bibnew/Biblioteca_UPAO_4_Sprints/server/app.js
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:256:9)
+      at packageResolve (node:internal/modules/esm/resolve:768:81)
+      at moduleResolve (node:internal/modules/esm/resolve:854:18)
+      at defaultResolve (node:internal/modules/esm/resolve:984:11)
+      at ModuleLoader.defaultResolve (node:internal/modules/esm/loader:780:12)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:704:25)
+      at ModuleLoader.resolve (node:internal/modules/esm/loader:687:38)
+      at ModuleLoader.getModuleJobForImport (node:internal/modules/esm/loader:305:38)
+      at ModuleJob._link (node:internal/modules/esm/module_job:137:49) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }
+
+
+Trazabilidad estática: 75 casos, 20 historias.
+Resultados de casos principales: {"NO EJECUTADO":75}

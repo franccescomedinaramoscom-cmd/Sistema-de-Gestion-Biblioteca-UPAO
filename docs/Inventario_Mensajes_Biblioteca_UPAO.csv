@@ -1,0 +1,181 @@
+﻿Archivo,Línea,Texto o plantilla literal,CP con coincidencia textual,Estado estático,Nota
+server/app.js,58,Muchos intentos. Intenta nuevamente en unos minutos.,CP-01-19,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,61,Escribe tu ID de usuario.,CP-01-09,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,65,ID o contraseña incorrectos.,"CP-01-02, CP-01-10, CP-01-11, CP-01-12, CP-01-13, CP-01-14, CP-01-15, CP-01-22",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,81,Tu sesión terminó. Ingresa de nuevo.,"CP-01-16, CP-01-17",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,83,La cuenta no está activa.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,85,Recarga la página e inicia sesión de nuevo.,CP-01-18,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,92,No tienes permiso para hacer eso.,"CP-02-23, CP-06-11, CP-07-18, CP-08-09, CP-09-15, CP-11-17, CP-11-18, CP-12-10, CP-13-10, CP-14-14, CP-15-11, CP-15-12, CP-16-04, CP-16-07, CP-16-08, CP-17-04, CP-18-07, CP-19-07, CP-20-07, CP-20-10",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,115,Registra estudiantes importando el padrón académico.,CP-02-18,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,116,Actualiza los datos académicos mediante el padrón.,CP-02-19,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,118,El estado debe ser activo o inactivo.,CP-02-20,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,120,Estudiante no encontrado.,"CP-02-21, CP-11-05",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,123,No puedes desactivar a alguien con un préstamo sin devolver.,CP-02-22,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/app.js,137,La búsqueda admite hasta 200 caracteres.,CP-04-04,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,140,Selecciona una categoría válida.,"CP-03-17, CP-04-05",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,158,El código del libro no debe pasar de 24 caracteres.,CP-03-10,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,162,Ingresa entre 1 y 20 autores.,"CP-03-13, CP-03-14",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,165,No repitas un mismo autor en el libro.,CP-03-16,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/app.js,167,Selecciona una categoría válida.,"CP-03-17, CP-04-05",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,179,Ya existe un libro con ese código.,CP-03-40,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,190,Libro no encontrado.,"CP-03-25, CP-03-26, CP-05-05",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,192,Ya existe otro libro con ese código.,CP-03-24,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,199,Libro no encontrado.,"CP-03-25, CP-03-26, CP-05-05",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,201,Ese código de ejemplar ya existe.,CP-03-31,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,207,Ejemplar no encontrado.,"CP-03-27, CP-03-28, CP-03-29",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,209,No se puede modificar el código de una copia prestada o reservada.,CP-03-36,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/app.js,212,Ya existe un ejemplar con ese código.,,Revisar / sin coincidencia literal,Plantillas interpoladas requieren datos concretos.
+server/app.js,217,Ejemplar no encontrado.,"CP-03-27, CP-03-28, CP-03-29",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,218,Elige un estado válido.,CP-03-32,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,219,No se puede cambiar un ejemplar reservado o prestado.,CP-03-37,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,234,Libro no encontrado.,"CP-03-25, CP-03-26, CP-05-05",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,236,No hay ejemplares disponibles para solicitar.,CP-05-06,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/app.js,238,Ya tienes una solicitud abierta de este libro.,CP-05-07,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/app.js,246,Solicitud no encontrada.,"CP-05-08, CP-06-05, CP-07-07",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,247,Ya no se puede cancelar esta solicitud.,CP-05-09,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,255,Solicitud no encontrada.,"CP-05-08, CP-06-05, CP-07-07",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,256,Esta solicitud ya fue atendida.,CP-06-08,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,258,Selecciona aprobar o rechazar.,CP-06-06,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,266,Este estudiante está inactivo o no vigente.,CP-06-10,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,272,Ya no quedan copias disponibles.,CP-06-09,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,285,Primero se debe aprobar la solicitud.,CP-07-08,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,287,El estudiante está inactivo o no vigente.,"CP-07-09, CP-12-07",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,292,El ejemplar ya no está reservado.,CP-07-10,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,304,Solicitud no encontrada.,"CP-05-08, CP-06-05, CP-07-07",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,310,El estudiante no está activo.,CP-07-14,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,312,Libro no encontrado.,"CP-03-25, CP-03-26, CP-05-05",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,316,La solicitud ya tiene otra copia reservada.,CP-07-16,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,325,No queda ningún ejemplar disponible.,CP-07-15,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,338,Préstamo no encontrado.,CP-08-05,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,339,Este préstamo ya fue devuelto.,CP-08-07,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,340,Primero registra la recuperación de la pérdida.,CP-08-08,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/app.js,342,Indica si el libro está bien o necesita mantenimiento.,CP-08-06,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,7,Revisa ${nombre}: usa una fecha válida.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,12,La fecha inicial no puede ser posterior a la final.,"CP-10-10, CP-18-06, CP-19-06, CP-20-06",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,35,El estudiante tiene una sanción vigente.,CP-11-10,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,36,El estudiante tiene una pérdida de libro sin resolver.,CP-13-09,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,53,La contraseña actual no es correcta.,CP-09-05,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,55,Las contraseñas nuevas no coinciden.,CP-09-08,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,56,La contraseña nueva debe ser diferente a la anterior.,CP-09-09,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,64,No existe esa cuenta.,CP-09-10,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,65,Antes debes comprobar la identidad del usuario.,CP-09-11,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,67,Las contraseñas no coinciden.,"CP-09-12, CP-14-09",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,80,No puedes consultar el historial de otra persona.,CP-10-05,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/avanzado.js,83,Escribe el código del estudiante.,CP-10-06,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,85,No se encontró al estudiante.,CP-10-07,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,100,Estudiante no encontrado.,"CP-02-21, CP-11-05",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,103,La sanción no puede terminar antes de hoy.,CP-11-08,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,105,Ya tiene una sanción vigente.,CP-11-09,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/avanzado.js,111,Sanción no encontrada.,"CP-11-11, CP-11-14",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,112,La sanción ya fue levantada.,CP-11-13,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,126,Se necesita un préstamo abierto.,"CP-12-04, CP-12-05, CP-13-04",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,127,No se puede renovar un préstamo vencido.,CP-12-06,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,128,El estudiante está inactivo o no vigente.,"CP-07-09, CP-12-07",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,135,Este préstamo ya llegó al límite de renovaciones.,CP-12-09,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,152,Se necesita un préstamo abierto.,"CP-12-04, CP-12-05, CP-13-04",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,153,Ya existe una incidencia de pérdida.,CP-13-05,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,160,No existe una pérdida pendiente.,CP-13-07,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,162,Indica el estado del ejemplar.,CP-13-08,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,164,El préstamo ya se cerró.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,178,El correo o código ya está registrado.,CP-14-10,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/avanzado.js,183,Elige un rol del personal.,CP-14-08,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,184,Las contraseñas no coinciden.,"CP-09-12, CP-14-09",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,191,Cuenta no encontrada.,CP-14-11,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,198,Cuenta no encontrada.,CP-14-11,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,199,Indica el estado activo o inactivo.,CP-14-12,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,203,No se puede desactivar al último administrador.,CP-14-13,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,227,La carrera ya existe.,CP-15-08,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,237,Carrera no encontrada.,CP-15-09,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,240,La carrera ya existe.,CP-15-08,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,243,Hay estudiantes en el ciclo ${mayor}. No puedes reducir el límite a ${ciclos}.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/avanzado.js,306,Selecciona si se activará la detección.,CP-13-13,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/index.js,6,Primero prepara la interfaz: npm.cmd run build (Windows) o npm run build.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/mejoras.js,11,Usa un período válido como 2027-I.,CP-02-10,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/mejoras.js,21,La carrera «${raw.carrera||''}» no existe en el catálogo.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/mejoras.js,63,Este mismo archivo ya se aplicó para el período indicado.,CP-02-16,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/mejoras.js,90,Ejemplar no encontrado.,"CP-03-27, CP-03-28, CP-03-29",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/mejoras.js,92,No se puede modificar la ubicación de un ejemplar dado de baja.,CP-03-38,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/mejoras.js,111,Sanción no encontrada.,"CP-11-11, CP-11-14",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/mejoras.js,112,Esta sanción ya fue levantada.,CP-11-16,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/seed.js,17,ID inicial en conflicto. Revisa la base de datos antes de migrar.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/util.js,11,"La contraseña debe tener de 8 a 10 caracteres, solo letras o números (sin espacios ni símbolos).","CP-09-06, CP-09-07",Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/util.js,30,Revisa ${campo}: debe tener entre ${min} y ${max} caracteres.,,Revisar / sin coincidencia literal,Plantillas interpoladas requieren datos concretos.
+server/util.js,35,"El ${campo} debe tener entre 3 y 30 letras, números o guiones.",,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/util.js,40,Usa un correo institucional @upao.edu.pe.,"CP-02-32, CP-14-07",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/util.js,51,Ingresa ambos apellidos del estudiante para comprobar el formato del correo institucional.,CP-02-34,Literal localizado en expectativa,Plantillas interpoladas requieren datos concretos.
+server/util.js,55,El correo no coincide con el formato configurado: ${prefijo} + número + @upao.edu.pe. Ingresa el correo que la UPAO le asignó realmente.,,Revisar / sin coincidencia literal,Plantillas interpoladas requieren datos concretos.
+server/util.js,63,${campo}: permitido de ${minimo} a ${maximo}.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/util.js,85,La fecha de devolución debe estar entre hoy y los próximos ${DIAS_MAX_PRESTAMO} días.,,Revisar / sin coincidencia literal,Plantillas interpoladas requieren datos concretos.
+server/util.js,94,El ID debe tener 9 dígitos y comenzar con 000.,"CP-02-24, CP-02-37, CP-14-06",Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/vigencia.js,5,Selecciona el tipo de padrón.,CP-02-11,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/vigencia.js,6,Confirma que el padrón oficial incluye a todos los estudiantes.,CP-02-12,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/vigencia.js,12,El período es anterior al padrón vigente.,CP-02-17,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,19,El archivo Excel debe ser .xlsx y pesar máximo 5 MB.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,22,Excel inválido: no se encontró el directorio del archivo XLSX.,CP-02-15,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,24,Excel inválido o demasiado grande.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,27,Excel inválido: directorio comprimido dañado.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,31,No se aceptan macros ni libros con código ejecutable.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,32,Excel inválido: ruta interna incorrecta.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,34,Excel inválido: una hoja es demasiado grande.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,35,Excel inválido: estructura de compresión.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,37,Excel truncado.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,40,El archivo Excel está dañado o usa una compresión no compatible.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,41,Excel inválido: tamaño interno incorrecto.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,50,Debes seleccionar un archivo Excel .xlsx válido.,CP-02-13,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,52,"Se requiere un archivo Excel .xlsx auténtico, no CSV renombrado.",CP-02-14,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,54,El archivo no contiene un libro Excel válido.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,57,El Excel debe contener una hoja llamada Padron (sin tilde).,CP-02-28,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,58,No se pudo identificar la hoja Padron.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,61,No se pudo encontrar la hoja Padron.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,64,El Excel no contiene los datos de la hoja Padron.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,70,Excel inválido: número de fila fuera de rango.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,75,Fila ${r}: el padrón no debe contener fórmulas. Copia sus valores antes de importarlo.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,80,Fila ${r}: hay una celda incompatible en ${col}.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,85,El Excel necesita cabeceras en la fila 1 y al menos un estudiante.,CP-02-30,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,86,Las cabeceras deben estar en la primera fila de la hoja Padron.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,89,En ${col}1 debe decir «${esperada}». Revisa las 6 cabeceras del Excel.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,90,El padrón solo admite las seis columnas indicadas (A a F).,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+server/xlsx_padron.js,91,Importa como máximo 2000 estudiantes por archivo Excel.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,35,Archivo rechazado: ${revision.resumen.errores} fila(s) con errores. No se guardó ningún cambio.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,40,"Padrón importado: ${r.resumen.nuevos} nuevo(s), ${r.resumen.actualizar} actualizado(s) y ${r.resumen.sin_cambios} sin cambios. Antiguos: ${r.vigencia.antiguos}; reincorporados: ${r.vigencia.reincorporados}; reservas liberadas: ${r.vigencia.reservas_liberadas}. Lote #${r.lote_id}.",,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,48,Selecciona un archivo Excel .xlsx. No se admiten CSV ni XLS antiguos.,CP-02-35,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,49,El Excel debe pesar como máximo 5 MB.,CP-02-36,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,110,Cambios guardados.,CP-14-15,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,146,Sanción corregida y auditada.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,153,No se pudo descargar el reporte,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,155,Préstamo renovado.,CP-12-13,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,159,Pérdida registrada.,CP-13-14,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,161,Libro en mantenimiento.,CP-13-16,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,161,Libro recuperado.,CP-13-15,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,173,Estado actualizado.,CP-02-40,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/avanzado.jsx,208,No se encontraron solicitudes; se descargó un Excel con encabezados.,CP-19-09,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,18,No se pudo completar la operación.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,71,Carrera actualizada. El cambio quedó registrado.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,71,Carrera agregada correctamente.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,200,Contraseña actualizada. La persona deberá iniciar sesión nuevamente.,CP-09-14,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,266,Cambios guardados correctamente.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,334,Cuando se solicite un libro aparecerá aquí.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,346,No encontramos libros,CP-04-07,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,346,Revisa los filtros o intenta con otro título.,CP-04-07,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,346,Solicitud enviada. Está pendiente de revisión.,CP-05-11,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,351,"Cuando un estudiante solicite un libro, aparecerá aquí.",,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,351,No hay solicitudes en este estado,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,351,Solicitud aprobada; copia reservada.,CP-06-12,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,351,Solicitud cancelada.,CP-05-13,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,351,Ve al catálogo para solicitar un libro.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,351,¿Cancelar esta solicitud?,CP-05-12,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,354,Puedes registrar uno cuando se apruebe una solicitud o al atender en biblioteca.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,363,Estado actualizado.,CP-02-40,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,363,¿${e.activo?'Desactivar':'Reactivar'} a ${e.nombres}?,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,374,Libro actualizado.,CP-03-45,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,374,Libro registrado con sus ejemplares.,CP-03-44,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,376,Estado del ejemplar actualizado.,CP-03-49,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,377,Ejemplar agregado correctamente.,CP-03-46,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,384,Ubicación actualizada.,CP-03-47,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,391,Código del ejemplar actualizado.,CP-03-48,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,396,Explica brevemente el motivo...,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,396,Solicitud rechazada con motivo registrado.,CP-06-13,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,397,Entrega registrada. El ejemplar ahora está prestado.,CP-07-19,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,399,Devolución registrada. Revisa si requiere mantenimiento.,CP-08-10,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,405,Para cuando el estudiante recoge un libro directamente en biblioteca.,,Revisar / sin coincidencia literal,Inventario estático de candidatos; confirmar contexto y comportamiento.
+src/main.jsx,405,Préstamo presencial registrado.,CP-07-20,Literal localizado en expectativa,Inventario estático de candidatos; confirmar contexto y comportamiento.

@@ -1,0 +1,9 @@
+VALIDACIÓN DE LA COPIA CON INTERFAZ LIMPIA Y PRUEBAS WEB
+- 20 historias y 75 identificadores CP sincronizados entre el Word corregido, JSON y código.
+- 34 pruebas aisladas aprobadas; dentro de ellas, 17 unitarias aprobadas.
+- Suite integral: 34 aprobadas, 37 eventos de fallo de carga; 75 CP principales no ejecutados. No son 37 defectos funcionales confirmados.
+- Suite de navegador: 0/8 aprobados; los 8 casos NO EJECUTADOS por falta de playwright-core.
+- Compilación: bloqueada por falta de Vite. Node disponible: 22.16.0; el proyecto requiere Node 24.15.0 o superior dentro de la rama 24. Registro npm no accesible desde este entorno.
+- Sintaxis JSX de main.jsx y avanzado.jsx: 0 errores según el analizador de TypeScript. Sintaxis JS de los scripts nuevos: correcta.
+- No se ha validado el flujo GitHub Actions en un repositorio real. No se realizó un despliegue público ni se grabó una sesión de navegador.
+- Los archivos de esta carpeta corresponden a esta revisión; los de la carpeta superior son históricos.

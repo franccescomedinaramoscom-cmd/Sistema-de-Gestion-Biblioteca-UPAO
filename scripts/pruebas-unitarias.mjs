@@ -1,0 +1,10 @@
+import { mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { spawnSync } from 'node:child_process';
+import { panel } from './panel-pruebas.mjs';
+mkdirSync('evidencias',{recursive:true});
+rmSync('evidencias/unitarias.xml',{force:true});
+const result=spawnSync(process.execPath,['--test','--test-reporter=spec','--test-reporter=junit','--test-reporter-destination=stdout','--test-reporter-destination=evidencias/unitarias.xml','tests/unitarias_demo.test.js','tests/reglas_basicas.test.js'],{encoding:'utf8'});
+const log=`Node ${process.version}\nFecha UTC: ${new Date().toISOString()}\nCódigo de salida: ${result.status}\n\n${result.stdout||''}${result.stderr||''}${result.error||''}`;
+writeFileSync('evidencias/unitarias.txt',log);process.stdout.write(log);
+panel({xmlPath:'evidencias/unitarias.xml',htmlPath:'evidencias/unitarias.html',title:'Biblioteca UPAO | Pruebas unitarias',exitCode:result.status,scope:'Demostración de funciones reales del servidor. No equivale a validar las 20 historias ni el despliegue.'});
+process.exitCode=result.status===0?0:1;

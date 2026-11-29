@@ -1,0 +1,108 @@
+name: Biblioteca UPAO - CI y despliegue de prueba
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  integrar:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.15.0'
+          cache: npm
+      - name: Instalar desde lockfile
+        run: npm ci
+      - name: Comparar informe y matriz con el catálogo
+        run: python3 scripts/verificar_documentos.py
+      - name: Verificar trazabilidad documental
+        run: npm run test:trazabilidad
+      - name: Pruebas automáticas y reporte
+        run: npm run test:report
+      - name: Compilar interfaz
+        run: npm run build
+      - name: Instalar herramienta de pruebas web
+        run: npm ci --prefix navegador --no-audit --no-fund
+      - name: Preparar Chromium
+        run: node navegador/node_modules/playwright-core/cli.js install --with-deps chromium
+      - name: Pruebas funcionales en navegador real
+        run: npm run test:e2e
+      - name: Verificar casos ejecutados
+        run: node scripts/trazabilidad.mjs evidencias/pruebas.xml evidencias/navegador.xml
+      - name: Guardar evidencias aun si hay fallos
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencias-pruebas
+          path: evidencias/
+          if-no-files-found: warn
+      - name: Entregar artefacto al siguiente job
+        uses: actions/upload-artifact@v4
+        with:
+          name: biblioteca-release
+          path: |
+            dist/
+            server/
+            scripts/smoke.mjs
+            package.json
+            package-lock.json
+  operacion-prueba:
+    needs: integrar
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24.15.0'
+      - uses: actions/download-artifact@v4
+        with:
+          name: biblioteca-release
+          path: release
+      - name: Instalar dependencias de ejecución
+        working-directory: release
+        run: npm ci --omit=dev
+      - name: Arrancar y verificar despliegue aislado
+        working-directory: release
+        run: |
+          set -o pipefail
+          npm run test:smoke | tee despliegue.txt
+      - name: Guardar evidencia de operación
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: evidencia-operacion
+          path: release/despliegue.txt
+          if-no-files-found: warn
+
+  desplegar-qa:
+    # Solo se habilita cuando el equipo proporciona un servidor de QA persistente.
+    if: github.event_name == 'push' && github.ref == 'refs/heads/main' && vars.DEPLOY_ENABLED == 'true'
+    needs: [integrar, operacion-prueba]
+    runs-on: ubuntu-24.04
+    concurrency:
+      group: biblioteca-qa-${{ github.repository }}
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: biblioteca-release
+          path: release
+      - name: Desplegar release validado por SSH
+        env:
+          QA_HOST: ${{ secrets.QA_HOST }}
+          QA_USER: ${{ secrets.QA_USER }}
+          QA_KEY: ${{ secrets.QA_SSH_KEY }}
+          QA_KNOWN_HOSTS: ${{ secrets.QA_KNOWN_HOSTS }}
+        run: |
+          set -euo pipefail
+          test -n "$QA_HOST" && test -n "$QA_USER" && test -n "$QA_KEY" && test -n "$QA_KNOWN_HOSTS"
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$QA_KEY" > ~/.ssh/id_qa; chmod 600 ~/.ssh/id_qa
+          printf '%s\n' "$QA_KNOWN_HOSTS" > ~/.ssh/known_hosts; chmod 600 ~/.ssh/known_hosts
+          tar -czf "$GITHUB_SHA.tar.gz" -C release .
+          ssh -i ~/.ssh/id_qa -o BatchMode=yes -o StrictHostKeyChecking=yes "$QA_USER@$QA_HOST" 'mkdir -p ~/biblioteca-qa/incoming'
+          scp -i ~/.ssh/id_qa -o BatchMode=yes -o StrictHostKeyChecking=yes "$GITHUB_SHA.tar.gz" scripts/desplegar-qa.sh "$QA_USER@$QA_HOST:~/biblioteca-qa/incoming/"
+          ssh -i ~/.ssh/id_qa -o BatchMode=yes -o StrictHostKeyChecking=yes "$QA_USER@$QA_HOST" "bash ~/biblioteca-qa/incoming/desplegar-qa.sh $GITHUB_SHA"

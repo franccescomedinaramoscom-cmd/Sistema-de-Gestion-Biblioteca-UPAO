@@ -1,0 +1,37 @@
+(node:3108) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ libro inicial de demostración conserva autores separados (2.048539ms)
+✔ XLSX real contiene las seis columnas, códigos y tildes (4.551569ms)
+✔ no acepta CSV renombrado ni texto plano por el importador (0.714646ms)
+✔ vista previa XLSX solo consulta y bloquea permisos de estudiante (3.131401ms)
+✔ valida XLSX con códigos duplicados, carrera desconocida y ciclo fuera del máximo (5.923357ms)
+✔ importa Excel sin confirmación manual, activa padrón y conserva trazabilidad (45.760727ms)
+✔ actualiza desde Excel solo alumno existente sin subir otros de ciclo o desactivarlos (2.884918ms)
+✔ guarda ubicación exacta y el historial sin alterar otros ejemplares (1.94502ms)
+✔ alertas no sancionan automáticamente y reportes no duplican copias (15.762042ms)
+✔ vencido ayer alerta; vence hoy no; las alertas no crean sanciones (6.233622ms)
+✔ administrador corrige una sanción con motivo y conserva historial (2.161846ms)
+✔ CP-17-03 | las alertas distinguen pérdida y atraso sin duplicación (aislada) (8.12464ms)
+(node:3109) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ el archivo rechazado no registra alumnos ni lotes (todo o nada) (12.956928ms)
+✔ un código ocupado por administrador o bibliotecario nunca se reusa para alumno (3.311695ms)
+✔ rechaza correo institucional que pertenece a otra cuenta aunque cambie el código (3.861477ms)
+✔ un clic importa todo el lote sin confirmar, nuevos activos en padrón (64.93246ms)
+(node:3115) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ CP-02-04 | Excel entregado: parser, vista previa, aplicación y repetición (aislada) (119.661507ms)
+✔ Contraseñas de 8 a 10 caracteres alfanuméricos (0.969093ms)
+✔ La contraseña se guarda protegida y puede comprobarse (167.506057ms)
+✔ Correo institucional y códigos únicos normalizados (0.406214ms)
+✔ Los ciclos deben ser enteros dentro del plan (0.21219ms)
+✔ Las fechas de vencimiento se verifican sin adelantar días (0.655189ms)
+✔ Formato de correo de estudiante relacionado con ambos apellidos (0.879324ms)
+ℹ tests 23
+ℹ suites 0
+ℹ pass 23
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 708.042635

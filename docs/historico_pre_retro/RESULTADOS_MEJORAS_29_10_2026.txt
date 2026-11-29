@@ -1,0 +1,108 @@
+TAP version 13
+# (node:1836) ExperimentalWarning: SQLite is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: libro inicial de demostración conserva autores separados
+ok 1 - libro inicial de demostración conserva autores separados
+  ---
+  duration_ms: 1.21622
+  type: 'test'
+  ...
+# Subtest: CSV acepta UTF-8, punto y coma, comillas y tildes
+ok 2 - CSV acepta UTF-8, punto y coma, comillas y tildes
+  ---
+  duration_ms: 0.552647
+  type: 'test'
+  ...
+# Subtest: vista previa solo consulta y bloquea permisos de estudiante
+ok 3 - vista previa solo consulta y bloquea permisos de estudiante
+  ---
+  duration_ms: 1.40245
+  type: 'test'
+  ...
+# Subtest: rechaza duplicados, carreras inexistentes y ciclos mayores
+ok 4 - rechaza duplicados, carreras inexistentes y ciclos mayores
+  ---
+  duration_ms: 1.034838
+  type: 'test'
+  ...
+# Subtest: importa, protege las cuentas nuevas y registra responsable, lote y período
+ok 5 - importa, protege las cuentas nuevas y registra responsable, lote y período
+  ---
+  duration_ms: 36.514494
+  type: 'test'
+  ...
+# Subtest: actualiza solo alumno existente sin subir a otros de ciclo o desactivarlos
+ok 6 - actualiza solo alumno existente sin subir a otros de ciclo o desactivarlos
+  ---
+  duration_ms: 1.497051
+  type: 'test'
+  ...
+# Subtest: guarda ubicación exacta y el historial sin alterar otros ejemplares
+ok 7 - guarda ubicación exacta y el historial sin alterar otros ejemplares
+  ---
+  duration_ms: 1.532283
+  type: 'test'
+  ...
+# Subtest: alertas no sancionan automáticamente y reportes no duplican copias
+ok 8 - alertas no sancionan automáticamente y reportes no duplican copias
+  ---
+  duration_ms: 12.829262
+  type: 'test'
+  ...
+# Subtest: vencido ayer alerta; vence hoy no; las alertas no crean sanciones
+ok 9 - vencido ayer alerta; vence hoy no; las alertas no crean sanciones
+  ---
+  duration_ms: 3.886447
+  type: 'test'
+  ...
+# Subtest: administrador corrige una sanción con motivo y conserva historial
+ok 10 - administrador corrige una sanción con motivo y conserva historial
+  ---
+  duration_ms: 1.915868
+  type: 'test'
+  ...
+# Subtest: Contraseñas de 8 a 10 caracteres alfanuméricos
+ok 11 - Contraseñas de 8 a 10 caracteres alfanuméricos
+  ---
+  duration_ms: 1.552694
+  type: 'test'
+  ...
+# Subtest: La contraseña se guarda protegida y puede comprobarse
+ok 12 - La contraseña se guarda protegida y puede comprobarse
+  ---
+  duration_ms: 138.371289
+  type: 'test'
+  ...
+# Subtest: Correo institucional y códigos únicos normalizados
+ok 13 - Correo institucional y códigos únicos normalizados
+  ---
+  duration_ms: 0.473819
+  type: 'test'
+  ...
+# Subtest: Los ciclos deben ser enteros dentro del plan
+ok 14 - Los ciclos deben ser enteros dentro del plan
+  ---
+  duration_ms: 0.3139
+  type: 'test'
+  ...
+# Subtest: Las fechas de vencimiento se verifican sin adelantar días
+ok 15 - Las fechas de vencimiento se verifican sin adelantar días
+  ---
+  duration_ms: 0.724644
+  type: 'test'
+  ...
+# Subtest: Formato de correo de estudiante relacionado con ambos apellidos
+ok 16 - Formato de correo de estudiante relacionado con ambos apellidos
+  ---
+  duration_ms: 0.573318
+  type: 'test'
+  ...
+1..16
+# tests 16
+# suites 0
+# pass 16
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 347.186688

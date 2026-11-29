@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<testsuites>
+	<testcase name="Contraseñas de 8 a 10 caracteres alfanuméricos" time="0.002597" classname="test"/>
+	<testcase name="La contraseña se guarda protegida y puede comprobarse" time="0.138238" classname="test"/>
+	<testcase name="Correo institucional y códigos únicos normalizados" time="0.000435" classname="test"/>
+	<testcase name="Los ciclos deben ser enteros dentro del plan" time="0.000225" classname="test"/>
+	<testcase name="Las fechas de vencimiento se verifican sin adelantar días" time="0.000701" classname="test"/>
+	<testcase name="Formato de correo de estudiante relacionado con ambos apellidos" time="0.000506" classname="test"/>
+	<testcase name="HU-07 | Préstamo inicial: acepta 5 y exactamente 7 días" time="0.000231" classname="test"/>
+	<testcase name="HU-07 | Préstamo inicial: rechaza 8, 29, 36 y 90 días" time="0.000738" classname="test"/>
+	<testcase name="HU-07 | Préstamo inicial: rechaza fecha anterior o inexistente" time="0.000393" classname="test"/>
+	<testcase name="UT-01 | Contraseña válida de 8 caracteres" time="0.000887" classname="test"/>
+	<testcase name="UT-02 | Contraseña válida de 10 caracteres" time="0.000362" classname="test"/>
+	<testcase name="UT-03 | Contraseña de 7 caracteres rechazada" time="0.000614" classname="test"/>
+	<testcase name="UT-04 | Contraseña de 11 caracteres rechazada" time="0.000172" classname="test"/>
+	<testcase name="UT-05 | Contraseña con símbolo rechazada" time="0.000123" classname="test"/>
+	<testcase name="UT-06 | Correo institucional normalizado" time="0.000175" classname="test"/>
+	<testcase name="UT-07 | Correo externo rechazado" time="0.000141" classname="test"/>
+	<testcase name="UT-08 | Ciclo 14 válido para un plan de 14" time="0.000119" classname="test"/>
+	<testcase name="UT-09 | Ciclo 11 inválido para un plan de 10" time="0.000322" classname="test"/>
+	<testcase name="UT-10 | Fecha de calendario inexistente" time="0.001010" classname="test"/>
+	<testcase name="UT-11 | Siete días adicionales desde la fecha anterior" time="0.000340" classname="test"/>
+	<!-- tests 20 -->
+	<!-- suites 0 -->
+	<!-- pass 20 -->
+	<!-- fail 0 -->
+	<!-- cancelled 0 -->
+	<!-- skipped 0 -->
+	<!-- todo 0 -->
+	<!-- duration_ms 222.239057 -->
+</testsuites>
